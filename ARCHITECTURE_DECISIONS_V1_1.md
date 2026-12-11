@@ -1,0 +1,51 @@
+# MASTER — Architecture Decisions v1.1
+
+**Register status:** append-only proposal records. These records do not modify or supersede earlier ADRs. All four decisions below remain PROPOSED pending explicit review.
+
+## ADR-2026-013 — Dual Economic Engine
+
+- **Status:** PROPOSED
+- **Date:** 2026-12-11
+- **Context:** MASTER must support both service transactions and access to physical production infrastructure. Treating the latter as a feature of a service Order would conflate capacity, contracts, costs, safety and lifecycle.
+- **Decision proposal:** Maintain Engine A (services/orders) and Engine B (facilities/resources/bookings) as distinct bounded domains with separate unit economics and KPIs, sharing identity, Party, agreements, evidence, trust, compliance, audit and financial records.
+- **Alternatives:** Service-only marketplace; unrelated second application; one generic transaction object for all activity. Rejected because each either excludes the platform's infrastructure mission or creates duplication/conflation.
+- **Consequences:** Shared platform core with engine-specific workflows, contracts, risk controls and reporting. No revenue model is selected.
+- **Impact:** SPECIFICATION, ARCHITECTURE, DATA_MODEL, BUSINESS_VALIDATION_LAYER, ROADMAP, reporting and accounting.
+- **Evidence:** Product direction confirmed for documentation on 2026-12-11. Market demand, legal classification and economics remain unverified.
+- **Approval required:** Product owner; technical and accounting review; legal review of each actual operating model.
+
+## ADR-2026-014 — Partner-Owned Infrastructure First
+
+- **Status:** PROPOSED
+- **Date:** 2026-12-11
+- **Context:** Owning premises and equipment creates capital, maintenance, staffing, safety and legal exposure before local demand is established.
+- **Decision proposal:** Validate Engine B initially through carefully selected partner-owned/partner-operated facilities and equipment where rights, roles, safety and commercial terms can be evidenced. Do not infer that partner-first removes MASTER's own duties.
+- **Alternatives:** Buy equipment/lease premises immediately; list any unverified facility. Rejected as premature capital and trust risk.
+- **Consequences:** Lower initial capital commitment but greater dependency on partner quality, availability and contract clarity. Each resource needs onboarding and suspension controls.
+- **Impact:** Facility onboarding, commercial terms, safety operations, partner contracts, MVP and unit economics.
+- **Evidence:** Founder direction to prioritize safe, staged launch; no partner, site or resource has been approved by this ADR.
+- **Approval required:** Product owner; legal, safety, insurance and operational review for each partner/site.
+
+## ADR-2026-015 — Resource and Capacity Domain Model
+
+- **Status:** PROPOSED
+- **Date:** 2026-12-11
+- **Context:** A physical facility contains zones and bookable capabilities; an EquipmentAsset is not always the same thing as a bookable Resource. Composite workstations and constrained production capacity must be representable.
+- **Decision proposal:** Model Facility → SpaceZone → Resource, with separate EquipmentAsset, ResourceCapability, ResourceAssetLink and optional ProductionCapacity. Model owner/operator/access-provider responsibilities as scoped, time-bounded Party relationships.
+- **Alternatives:** One generic equipment table; one resource per user; facility as a flat listing. Rejected because these cannot represent composite resources, multiple assets, partner roles and changing inventory safely.
+- **Consequences:** More explicit relationships and evidence; historical reservations must snapshot relevant asset links and policies. Final relational schema depends on the selected database.
+- **Impact:** DATA_MODEL, API, access control, inventory, booking, maintenance and audit.
+- **Evidence:** Conceptual design in SPACE_AND_EQUIPMENT_MODEL.md; no database or production schema selected.
+- **Approval required:** Technical/data review, security review and site operations review.
+
+## ADR-2026-016 — Independent Booking Lifecycle
+
+- **Status:** PROPOSED
+- **Date:** 2026-12-11
+- **Context:** Resource allocation requires concurrency, capacity, expiry, check-in/out and condition handling that do not belong in Order or Payment state machines.
+- **Decision proposal:** Introduce Reservation with an independent state machine, immutable ReservationEvent history, time-bounded ResourceAccessGrant, server-side eligibility checks, idempotency and transactional capacity allocation. Keep BookingStatus, PaymentStatus, AccessStatus and ResourceCondition independent.
+- **Alternatives:** Represent booking as an Order subtype; reserve capacity only in frontend; use payment success as confirmation. Rejected because they create lifecycle and concurrency errors.
+- **Consequences:** Requires transactional allocation and robust expiry handling. Specific database constraints must be selected only after confirming the actual DBMS and load/concurrency requirements.
+- **Impact:** Booking API, data model, security, audit, operations, payment and support.
+- **Evidence:** Conceptual lifecycle and acceptance criteria in BOOKING_AND_CAPACITY_MODEL.md; no implementation or test evidence.
+- **Approval required:** Technical/data/security review and legal/operational review of cancellation, access and payment terms.
