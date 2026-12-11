@@ -71,3 +71,8 @@ Treat CVs, contact details, application status, interview notes, hiring outcomes
 
 Public vacancy search must never expose candidate profiles. Employer membership/representation revocation immediately affects future access; audit historical actions. Provide retention, correction and deletion workflows subject to approved legal holds. Referral links must be opaque, revocable and must not encode candidate identity.
 
+
+
+## Foundation v1.4 — source ingestion security
+
+Source adapters use least-privilege credentials, scoped tokens and per-source rate limits; secrets never reach clients or logs. Treat fetched pages/feeds as untrusted: sanitize markup, validate URLs and redirects, defend against SSRF, malicious attachments, parser exploits and poisoned feeds. Restrict outbound fetches to approved domains and block private/link-local destinations. Preserve provenance and adapter version. Apply rights-based retention, takedown propagation and cache/index invalidation. Separate public vacancy fields from candidate application data. Never bypass CAPTCHA, authentication or anti-bot controls.
