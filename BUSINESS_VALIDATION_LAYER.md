@@ -194,3 +194,13 @@ This layer does not implement the marketplace, choose a payment provider, approv
 - Legal, tax, accounting, provider, demand, and operational conclusions: NOT VERIFIED.
 - Implementation: DOCUMENT ONLY — NOT IMPLEMENTED.
 - Approval: PROPOSED — product-owner and professional review required.
+
+
+## 12. Separate validation track — Infrastructure Engine
+
+Validate Engine B independently from the home-service marketplace. Interview potential users, resource owners/operators and partner facilities; record current alternatives, willingness to pay, required equipment, acceptable travel distance, supervision needs and repeat-use frequency. Treat statements, observed behavior, paid use and estimates as distinct evidence classes.
+
+Run a manually fulfilled partner-resource experiment before buying equipment or leasing premises. Track capacity offered, reserved, actually used and billable separately. Include partner share, acquisition, staffing, consumables, cleaning, maintenance, utilities, downtime, no-shows, support and incident costs. Do not infer demand from registrations or reservations that never occurred.
+
+The first production category remains OPEN until discovery and risk review identify a suitable low-risk opportunity. Apply the same claim-level evidence, stop rules and legal/data gates used elsewhere in this document.
+
