@@ -103,3 +103,16 @@
 - **Impact:** ARCHITECTURE.md, DATA_MODEL.md, SPECIFICATION.md, search/indexing, authorization, audit, analytics and future API contracts.
 - **Evidence:** Product and architecture direction recorded in the MASTER project discussion on 2026-12-11/12; current target domains are documented in DATA_MODEL.md, EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md, BOOKING_AND_CAPACITY_MODEL.md and VACANCY_AGGREGATION_ARCHITECTURE.md. No schema, implementation or test evidence is claimed.
 - **Approval required:** Product owner; technical/data/security review; domain-specific legal review before each workflow is activated.
+
+
+## ADR-2026-021 — Backend API and Logical Data Contract
+
+- **Status:** PROPOSED — documentation baseline; not approved as a physical schema or implementation.
+- **Date:** 2026-12-12
+- **Context:** The aggregator-first product direction and shared platform model require a backend contract that prevents source ingestion, vacancy publication, candidate applications, service orders and resource reservations from collapsing into one lifecycle. The repository currently contains conceptual models but no verified production schema/API.
+- **Decision proposal:** Define a versioned REST API under `/api/v1`, OpenAPI 3.1 as the API contract, and a modular-monolith backend with explicit module ownership. Recommend PostgreSQL as the default relational system of record, subject to repository, hosting, data-residency and operational review. Implement Phase 1 around approved source registry, ingestion, vacancy catalogue, provenance, freshness, moderation, search and safe outbound apply. Keep employer workspace, in-platform applications and paid referrals optional and disabled until explicit authority/data/legal gates pass. Keep Engine A and Engine B as separate bounded contexts.
+- **Alternatives:** Begin coding without an agreed contract; create a universal Opportunity/Transaction model; introduce microservices and distributed infrastructure before measured need; make employer registration a catalogue prerequisite. Rejected because these approaches increase ambiguity, conflate domain lifecycles or contradict the aggregator-first product direction.
+- **Consequences:** Adds a logical data model, endpoint inventory, authorization boundaries, state lifecycles, security/privacy requirements and acceptance matrix. Exact SQL schema, framework, runtime, provider selection and production hosting remain open. No implementation, legal approval or test pass is implied.
+- **Impact:** BACKEND_API_DATABASE_SPECIFICATION.md, ARCHITECTURE.md, DATA_MODEL.md, SECURITY.md, API/OpenAPI, migrations, authorization, source adapters, tests and operational runbooks.
+- **Evidence:** Existing Foundation v1.4 documents and founder-approved aggregator-first direction. Technical defaults in the specification are recommendations, not verified repository facts.
+- **Approval required:** Product owner; technical/data/security review; source-specific and Russian legal review before relevant production activation.
