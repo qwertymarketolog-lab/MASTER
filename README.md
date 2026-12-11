@@ -38,6 +38,7 @@ MASTER объединяет три самостоятельных, но связ
 ## Карта документации
 
 - `SPECIFICATION.md` — продуктовые границы, акторы и пользовательские сценарии.
+- `BACKEND_API_DATABASE_SPECIFICATION.md` — proposed backend/API contract, logical data model, authorization, security and acceptance matrix (not implemented).
 - `ARCHITECTURE.md` — модули, системные границы и интеграции.
 - `DATA_MODEL.md` — концептуальные сущности и жизненные циклы.
 - `MASTER_CONCEPTUAL_PLATFORM_MAP.md` — карта общего ядра, трёх двигателей и Opportunity как read/search projection.
