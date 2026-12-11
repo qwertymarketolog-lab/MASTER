@@ -73,3 +73,13 @@ MVP не является ERP мастерской или полноценной
 ## Управление изменениями
 
 Перед изменением требований или архитектуры прочитать `CHANGE_MANAGEMENT.md`. Новые ADR дополняют историю и не переписывают прежние решения. Никакой PR не сливается только потому, что документы добавлены: необходимы перекрёстная проверка, юридические/операционные gate и подтверждение критериев приёмки.
+
+
+## Foundation v1.2 — employment-first product priority
+
+The near-term product priority is **Engine C — Employment and Referrals**: help people discover legitimate earning opportunities from verified employers, apply without a CV-only barrier, and participate in transparent employer-authorized referral programs. Engines A (services/orders) and B (spaces/equipment/production access) remain distinct complementary engines.
+
+The mission is access to opportunity, not a guarantee of employment or income. Employer segments (factories, enterprises, logistics, retail, services, banks, IT and SMEs) are target segments, not claimed partnerships. See EMPLOYMENT_AND_REFERRAL_ENGINE.md for opportunity types, employer verification, candidate experience, hiring pipeline, referral rules, privacy, legal gates and MVP.
+
+MASTER now has three engines sharing one identity and trust core. Engine C is the near-term product and go-to-market priority; no existing engine or legal boundary is silently removed.
+
