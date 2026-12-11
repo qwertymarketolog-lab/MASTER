@@ -204,3 +204,12 @@ Run a manually fulfilled partner-resource experiment before buying equipment or 
 
 The first production category remains OPEN until discovery and risk review identify a suitable low-risk opportunity. Apply the same claim-level evidence, stop rules and legal/data gates used elsewhere in this document.
 
+
+## Foundation v1.2 — Employment Engine validation
+
+Validate Engine C separately from services and infrastructure. Start with direct conversations and written pilot intent from a small number of real employers; do not assume enterprise access or scrape job boards. Validate vacancy authenticity, actual hiring demand, time-to-fill, candidate response, qualification thresholds, entry-level opportunities, employer willingness to pay and repeat usage.
+
+Run a manual funnel with explicit denominators: verified employers, active vacancies, applications, qualified applications, interviews, offers, hires and retention where measurable. Separate candidate referral, employee referral and MASTER sourcing. Validate attribution integrity and the employer-defined qualifying event before discussing rewards. Clicks, registrations and CV submissions are not proof of hiring demand or successful placement.
+
+Candidate discovery must include people with no formal experience and test whether structured skill profiles, entry-level roles and employer training create real access rather than merely more registrations. Monitor misleading vacancies, employer no-response, candidate complaints and discriminatory outcomes. Monetization remains a hypothesis until contracts, legal/tax treatment and repeat employer willingness to pay are evidenced. See EMPLOYMENT_AND_REFERRAL_ENGINE.md.
+
