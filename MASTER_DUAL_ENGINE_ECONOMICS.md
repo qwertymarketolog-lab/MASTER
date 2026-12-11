@@ -97,3 +97,23 @@ For each engine separately:
 7. explicit go/hold/stop decision.
 
 No blended “platform PMF” claim from one engine's results.
+
+
+## 9. Foundation v1.2 — third engine and near-term priority
+
+MASTER now has three distinct engines:
+
+- **Engine A — Services and orders:** customer demand and independent provider delivery.
+- **Engine B — Infrastructure and production access:** facilities, resources, equipment and bookable capacity.
+- **Engine C — Employment and referrals:** verified employer vacancies, candidate applications, hiring pipeline and employer-authorized referral programs.
+
+Engine C is the near-term product and go-to-market priority. Engines A and B remain strategically relevant: they provide additional earning routes and can support a person's progression where a direct vacancy is not the right next step. The three engines share Account, Person, Party, Organization, Membership, Representation, Evidence, Agreements, Consent, Trust, Compliance, Audit, Notifications and Financial Records. Their contracts, states, KPIs, costs and legal roles remain distinct.
+
+### Engine C economics and KPIs
+
+Potential employer-funded revenue hypotheses: recruiter/employer subscription, vacancy campaign/publication, qualified sourcing service, success-based recruitment/referral fee under a written agreement, and employer-funded referral administration. No candidate application fee and no pay-to-be-considered ranking.
+
+Track separately: verified active employers, live verified vacancies, qualified applications, interview rate, offer rate, hires, time-to-fill, retained hires where measurable, employer repeat usage, candidate response/complaints, referral attribution accuracy, confirmed qualifying events, reward disputes and payout completion. Clicks and submitted CVs are not hires.
+
+No revenue model or referral reward flow is approved until employer contracts, legal/tax classification, candidate-data handling, provider and accounting reviews are complete. Detailed design: EMPLOYMENT_AND_REFERRAL_ENGINE.md.
+
