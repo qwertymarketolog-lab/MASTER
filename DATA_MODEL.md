@@ -116,3 +116,10 @@ FacilityPartyRole and ResourcePartyRole connect existing Party records to facili
 
 Reservation stores a frozen rate/policy snapshot and independent event history. BookingStatus, PaymentStatus, AccessStatus, ResourceCondition and IncidentStatus remain separate. See SPACE_AND_EQUIPMENT_MODEL.md and BOOKING_AND_CAPACITY_MODEL.md. Physical access instructions and precise location data require restricted, booking-scoped access.
 
+
+## Foundation v1.2 — employment and referral entities
+
+Conceptual additions (not a frozen schema): EmployerProfile, EmployerVerification, EmployerMembership, EmployerRepresentative, JobVacancy, VacancyVersion, VacancySourceEvidence, OpportunityTermsSnapshot, CandidateProfile, CandidateSkill, CandidateAvailability, CandidatePreference, JobApplication, ApplicationEvent, HiringPipelineStage, Interview, OfferRecord, HiringOutcome, ReferralProgram, ReferralProgramTermsVersion, ReferralLink, ReferralAttribution, CandidateReferral, ReferralQualificationEvent, ReferralRewardClaim, ReferralRewardDecision, ReferralPayoutReference, CandidateConsent, EmployerDataAccessGrant and VacancyReport.
+
+Reuse Account, Person, Party, Organization, Membership, Representation, Evidence, ConsentOrLegalBasisRecord, AuditEvent, NotificationDelivery and PaymentReference. Employer is not a new identity principal. Candidate application is independent of Order and Reservation. Referral reward claims are not wallet balances and must reference employer terms, qualifying evidence and approved payout records. Candidate CV/application data is purpose-limited and separately access-controlled. See EMPLOYMENT_AND_REFERRAL_ENGINE.md.
+
