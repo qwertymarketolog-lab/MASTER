@@ -128,3 +128,8 @@ Reuse Account, Person, Party, Organization, Membership, Representation, Evidence
 ## Foundation v1.4 — vacancy aggregation entities
 
 Conceptual additions: VacancySource, SourceRegistryEntry, SourcePermissionEvidence, SourceAdapter, SourceFetchRun, SourcePayloadReference, VacancyRecord, VacancyVersion, VacancyNormalization, VacancyDeduplicationCluster, VacancyFreshnessEvent, VacancyModerationCase, OutboundRedirectEvent, SourceTakedownRequest and ApplyRoute. Keep source publisher, employer-as-published, verified employer Organization, MASTER partner Organization and referral sponsor as distinct references/statuses. Source provenance and permission policy are mandatory for publication. Store raw source payload only where rights/retention allow. Default apply route is external; candidate application records exist only for authorized in-platform submissions. Ordinary share events do not create paid ReferralAttribution or reward claims.
+
+
+## Platform domain map cross-reference
+
+The cross-engine conceptual map, including the read-only Opportunity projection boundary and the independent lifecycles of vacancy, service/order, resource/reservation and later project domains, is maintained in `MASTER_CONCEPTUAL_PLATFORM_MAP.md`. This map is conceptual and does not replace this model or authorize a physical schema.
