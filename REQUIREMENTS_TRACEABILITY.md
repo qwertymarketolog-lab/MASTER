@@ -122,3 +122,19 @@ These requirements are documentation-level proposals. No employer, vacancy, refe
 | F13-11 | Legal, privacy, security and operational gates pass before launch | Launch blockers in test matrix | Written approvals/runbooks | BLOCKED |
 
 F13 tests are specifications and remain NOT RUN until executed against an implementation. No pass or employer result is implied.
+
+
+## Foundation v1.4 — aggregator requirements
+
+| ID | Requirement | Design reference | Verification evidence | Status |
+|---|---|---|---|---|
+| AGG-01 | Approved sourced vacancies can appear without employer registration | VACANCY_AGGREGATION_ARCHITECTURE.md §§1–2 | Source-origin integration test | NOT VERIFIED |
+| AGG-02 | Access/display rights recorded per source | §§3, 11 | Source registry review/audit | BLOCKED |
+| AGG-03 | Every listing has provenance, source label and freshness | §§4–7 | Ingestion/UI tests | NOT VERIFIED |
+| AGG-04 | Publisher, employer and MASTER partner are distinct | §§2, 5 | Domain/UI tests | NOT VERIFIED |
+| AGG-05 | Default apply route opens original destination | §6 | Redirect integration test | NOT VERIFIED |
+| AGG-06 | In-platform application requires explicit authorization | §6 | Authorization/data-flow test | NOT VERIFIED |
+| AGG-07 | Duplicate, stale, closed and withdrawn vacancies handled | §§4, 7 | Ingestion lifecycle tests | NOT VERIFIED |
+| AGG-08 | Ordinary sharing creates no paid referral entitlement | §8 | Referral boundary tests | NOT VERIFIED |
+| AGG-09 | Paid referral requires sponsor authority and qualifying evidence | §8 | Program authorization tests | BLOCKED |
+| AGG-10 | No unsupported partner/endorsement claims | §§2, 7 | Moderation tests | NOT VERIFIED |
