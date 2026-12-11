@@ -262,3 +262,11 @@ A provider report is not proof of MASTER's bank receipt unless it evidences that
 ### 8.6 Pilot scope boundary — proposal, not launch approval
 
 Initial technical scope to evaluate: domestic Russian transactions, RUB only, one approved provider/legal flow at a time, and payment methods explicitly supported and contractually enabled by that provider (candidate cards and SBP). Exclude foreign payers/payees, cross-border transfers, FX, crypto, cash collection, stored value, wallet, peer-to-peer balance transfer and multi-currency ledger from pilot design. These exclusions do not make every domestic card/SBP flow lawful. Every method remains disabled until legal, provider, fiscalization, data and operational gates pass.
+
+
+## Foundation v1.1 — reservation/financial boundary
+
+Reservation and its lifecycle are operational records, not financial ledger entries. BookingStatus, PaymentStatus, AccessStatus and ResourceCondition must not be collapsed. A confirmed booking may have no payment, a direct-to-provider payment, or a separately approved provider-mediated payment route; the actual model must be evidenced.
+
+Do not create internal stored value, wallet, escrow, payment split or automatic damage debit for infrastructure access by implication. Deposits, cancellations, refunds, damage claims, owner/operator settlements and MASTER fees require scenario-specific legal, provider and accounting approval. Financial records must reconcile to authoritative provider/bank evidence and remain separate from the reservation event stream.
+
