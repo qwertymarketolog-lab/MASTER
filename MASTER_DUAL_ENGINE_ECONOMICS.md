@@ -1,4 +1,6 @@
-# MASTER — Dual Engine Economics v1.1
+# MASTER — Economic Engines A/B and Employment Engine C (v1.2)
+
+**Current product priority:** Engine C — Employment and Referrals. The original A/B unit economics below remain valid for their domains; Engine C is specified in EMPLOYMENT_AND_REFERRAL_ENGINE.md.
 
 **Status:** PROPOSED business architecture. All prices and scenarios are hypotheses until validated with real customers, providers and accountants.
 
