@@ -43,3 +43,18 @@
 
 ## Pilot metrics (targets to validate, not existing results)
 Track qualified providers, active providers, customer requests, response time, order conversion, completed orders, cancellation, complaint rate, repeat usage, verified evidence completeness, provider retention, and contribution margin. Do not optimize for raw registrations alone.
+
+
+## Foundation v1.1 — parallel pilot experiment
+
+### Stage 1B — Partner resource access validation (separate from service MVP)
+
+- Interview prospective users, equipment owners and facility operators.
+- Select one low-risk partner resource only after rights, operator, condition, access and safety evidence are reviewed.
+- Publish a limited availability calendar and manually approve reservations.
+- Record rate/terms snapshot, prerequisites, check-in/out, condition inspection and incidents.
+- Measure reserved, used and billable capacity separately from Engine A orders.
+- Keep all payments and deposits outside platform custody unless a distinct legal/provider/accounting approval is obtained.
+
+**Exit:** real usage and repeat-demand evidence; resource-level contribution model; named operational owner; partner/site legal and safety review; documented stop conditions. No equipment purchase or facility lease is implied.
+
