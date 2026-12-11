@@ -3,26 +3,39 @@ import { notFound } from "next/navigation";
 import { demoSources, demoVacancies } from "@/lib/demo/data";
 import { VacancyCard } from "@/components/cards/vacancy-card";
 import { DemoMark } from "@/components/feedback/status-badge";
-import { computeFreshness, freshnessLabels, employmentLabels } from "@/lib/demo/filters";
+import {
+  computeFreshness,
+  employmentLabels,
+  findPublicVacancyById,
+  freshnessLabels,
+  getPublicVacancies,
+} from "@/lib/demo/filters";
 
 export const metadata: Metadata = { title: "Вакансия (демо)" };
 
-// Неизвестный id не рендерится вовсе, а отдаётся 404 (ТЗ, дефект 1):
-// набор страниц фиксирован демо-набором данных.
+// Статические страницы создаются только для публично доступных вакансий.
+// Неизвестные и закрытые записи не должны публиковаться даже при прямом URL.
 export const dynamicParams = false;
 
-// Страницы каталога генерируются статически из демо-набора.
 export function generateStaticParams() {
-  return demoVacancies.map((vacancy) => ({ id: vacancy.id }));
+  return getPublicVacancies(demoVacancies, demoSources).map((vacancy) => ({
+    id: vacancy.id,
+  }));
 }
 
-export default async function VacancyPage({ params }: { params: { id: string } }) {
-  const vacancy = demoVacancies.find((v) => v.id === params.id);
-  if (!vacancy) {
-    // Неизвестный id — честный 404, а не runtime-ошибка (ТЗ, дефект 1).
-    notFound();
-  }
-  const source = demoSources.find((s) => s.id === vacancy.sourceId);
+export default async function VacancyPage({
+  params,
+}: {
+  params: { id: string };
+}) {
+  const vacancy = findPublicVacancyById(
+    params.id,
+    demoVacancies,
+    demoSources,
+  );
+  if (!vacancy) notFound();
+
+  const source = demoSources.find((item) => item.id === vacancy.sourceId);
   if (!source) notFound();
 
   const dateFormat = new Intl.DateTimeFormat("ru-RU", { dateStyle: "medium" });

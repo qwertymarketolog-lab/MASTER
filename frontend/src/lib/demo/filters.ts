@@ -8,6 +8,45 @@ export const FRESH_DAYS = 7;
 export const OUTDATED_DAYS = 30;
 
 /**
+ * Публичная выдача разрешена только для ACTIVE-источника с явным
+ * разрешением display. Остальные статусы требуют отдельного решения
+ * и по умолчанию закрыты (fail closed).
+ */
+export function isVacancyPubliclyAvailable(
+  vacancy: Vacancy,
+  sources: VacancySource[],
+): boolean {
+  const source = sources.find((item) => item.id === vacancy.sourceId);
+  return Boolean(
+    source &&
+      source.status === "ACTIVE" &&
+      source.permissions.display === true,
+  );
+}
+
+/** Единственная точка поиска вакансии, доступной публичному посетителю. */
+export function findPublicVacancyById(
+  id: string,
+  vacancies: Vacancy[],
+  sources: VacancySource[],
+): Vacancy | undefined {
+  return vacancies.find(
+    (vacancy) =>
+      vacancy.id === id && isVacancyPubliclyAvailable(vacancy, sources),
+  );
+}
+
+/** Только публично доступные записи; используется и для выдачи, и для SSG. */
+export function getPublicVacancies(
+  vacancies: Vacancy[],
+  sources: VacancySource[],
+): Vacancy[] {
+  return vacancies.filter((vacancy) =>
+    isVacancyPubliclyAvailable(vacancy, sources),
+  );
+}
+
+/**
  * Актуальность вакансии вычисляется от даты последней успешной проверки
  * (lastVerifiedAt), а не по текстовому статусу. Если проверки не было — unknown.
  */
@@ -20,7 +59,7 @@ export function computeFreshness(
     (now.getTime() - new Date(vacancy.lastVerifiedAt).getTime()) /
       (24 * 60 * 60 * 1000),
   );
-  if (days < 0) return "unknown"; // дата из будущего — не доверяем
+  if (days < 0) return "unknown";
   if (days <= FRESH_DAYS) return "fresh";
   if (days <= OUTDATED_DAYS) return "stale";
   return "outdated";
@@ -39,15 +78,7 @@ export function filterVacancies(
   sources: VacancySource[],
   now: Date = new Date(),
 ): Vacancy[] {
-  return vacancies.filter((vacancy) => {
-    // Источник с неактивным статусом прав не попадает в открытую выдачу:
-    // NOT_VERIFIED / REVOKED / ERROR не считаются разрешением на отображение.
-    const source = sources.find((s) => s.id === vacancy.sourceId);
-    if (!source || !source.permissions.display) return false;
-    if (source.status === "NOT_VERIFIED") return false;
-    if (source.status === "REVOKED") return false;
-    if (source.status === "ERROR") return false;
-
+  return getPublicVacancies(vacancies, sources).filter((vacancy) => {
     if (filters.query && filters.query.trim() !== "") {
       const q = filters.query.trim().toLowerCase();
       const haystack = `${vacancy.title} ${vacancy.employerName}`.toLowerCase();
