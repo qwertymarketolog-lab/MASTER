@@ -12,7 +12,7 @@ The near-term product and go-to-market priority is **Engine C — Employment and
 
 - **Engine A — Services and orders:** customer engages a provider/Party for a service or deliverable.
 - **Engine B — Infrastructure and production access:** user reserves a facility, workstation, equipment or production capacity.
-- **Engine C — Employment and referrals:** employer publishes an opportunity, candidate applies, employer controls selection/hiring, and an authorized referral program attributes sources and may calculate a contractually agreed reward.
+- **Engine C — Vacancy aggregation, employment and referrals:** MASTER publishes permitted vacancy records from approved sources; employer onboarding and in-platform applications are optional authorized integrations; employer controls any hiring decision; paid referral is separate and sponsor-authorized.
 
 Do not collapse employment into service Orders or represent a gig as employment. One person may use all three engines, but each opportunity must disclose its legal/commercial type.
 
@@ -29,7 +29,7 @@ Every listing has an explicit type:
 
 The type is not merely a UI label: it determines terms, lifecycle and legal review. Contractor work is not labelled employment; training is not represented as guaranteed hiring; volunteering is not disguised paid work.
 
-Disclose employer identity, source/verification status, location/remote mode, schedule, compensation or applicable disclosure policy, duties, requirements, engagement type, selection stages, expected start and deadline. Material changes to compensation, location, engagement type or requirements are versioned and communicated to affected candidates.
+Disclose employer name as published, source publisher, employer identity/verification status (including UNKNOWN where appropriate), location/remote mode, schedule, compensation or applicable disclosure policy, duties, requirements, engagement type, selection stages, expected start and deadline. Material changes to compensation, location, engagement type or requirements are versioned and communicated to affected candidates.
 
 ## 4. Candidate experience
 
@@ -45,7 +45,7 @@ This section applies only when an employer chooses a direct workspace, authorize
 
 Where a direct employer relationship exists, verify the employer organization and authorized representative; identify the actual employer/hiring decision-maker; agree vacancy, applicant-data, communication and referral terms; verify vacancy source and material claims; audit employer workspace administrators.
 
-Vacancy states: DRAFT → REVIEW_REQUIRED → PUBLISHED → PAUSED / CLOSED / EXPIRED, with REJECTED, WITHDRAWN and SUSPENDED alternatives. Revalidate stale vacancies. Do not publish scraped/copied vacancies without source authorization and terms.
+For employer-authored vacancies in an optional direct workspace, states may be DRAFT → REVIEW_REQUIRED → PUBLISHED → PAUSED / CLOSED / EXPIRED, with REJECTED, WITHDRAWN and SUSPENDED alternatives. Sourced aggregator records use the source/ingestion lifecycle in VACANCY_AGGREGATION_ARCHITECTURE.md and EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md; do not force them through employer onboarding states. Revalidate stale vacancies. Do not fetch or display source content without permission for the intended access and display.
 
 ## 6. Optional in-platform application and hiring pipeline
 
