@@ -56,3 +56,11 @@ Before launch: threat-model review, dependency scan, static analysis, authorizat
 ## 9. Secure failure behavior
 
 Provider outages, invalid signatures, authorization ambiguity, stale membership, missing authority, inconsistent payment status, and insufficient evidence fail closed for consequential actions. Do not silently downgrade identity, payment, or expert-review assurance.
+
+
+## Foundation v1.1 — physical resource and booking controls
+
+Treat facility access, exact access instructions, resource availability, safety credentials and incident records as sensitive operational data. Enforce Party-scoped authorization server-side across APIs, search, exports, notifications, background jobs and object storage. Reveal exact entry/access details only to an authorized confirmed reservation at the approved time.
+
+Reservation allocation must be transactional and idempotent; frontend availability checks are not concurrency controls. Access grants must be scoped to a reservation, resource, person/acting Party, allowed actions and validity interval, and must be revocable. A confirmed reservation never overrides maintenance lockout, incident suspension or missing safety prerequisites. Log grant, revoke, check-in/out and operator override events.
+
