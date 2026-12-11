@@ -88,3 +88,8 @@ MASTER now has three engines sharing one identity and trust core. Engine C is th
 
 The candidate audience includes people with no profession or experience and qualified specialists. The first employer cohort is planned as 3–5 verified employers across 2–3 segments (production/technical, logistics/warehouse, retail/service; office/digital/SME optional when there is a real responsive employer). This is a controlled hypothesis, not confirmed partnerships. See EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md for the three actor journeys, attribution precedence, access matrix and acceptance tests.
 
+
+
+## Foundation v1.4 — aggregator-first correction
+
+MASTER's primary employment product is a **multi-source vacancy aggregator**. Vacancies from known brands and enterprises may appear without employer registration or partnership when source access/display rights permit. Default application route is click-through to the original official employer/ATS page. In-platform applications, employer workspaces and paid referral programs are optional authorized integrations, not prerequisites. A listing does not imply partnership or endorsement. See VACANCY_AGGREGATION_ARCHITECTURE.md.
