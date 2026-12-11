@@ -89,3 +89,15 @@ No status advances automatically because a document was committed.
 | REQUIREMENTS_TRACEABILITY.md | F11 requirements and implementation/verification evidence |
 
 This addendum is the v1.1 change map. The detailed domain contracts are in the four dedicated documents linked from README.
+
+
+## 9. Foundation v1.2 — employment-first extension
+
+The product priority is extended from two engines to three. Engine C — Employment and Referrals — becomes the near-term product and go-to-market priority, while Engine A (services/orders) and Engine B (infrastructure/production access) remain independent complementary engines.
+
+The central mission is access to legitimate earning opportunities, including entry-level work and training pathways for people without a profession, equipment or customer base. This is not a promise or guarantee of employment or income. Target employer categories are not evidence of signed partnerships.
+
+The domain contract, vacancy/application/referral lifecycles, data model, employer verification, candidate privacy, monetization hypotheses, API and legal gates are specified in EMPLOYMENT_AND_REFERRAL_ENGINE.md. This v1.2 extension is a product direction; its domain design and all referral/payment mechanisms remain subject to technical, legal, employer and operational review.
+
+Open decisions: first employer segment and pilot employers; direct employer vs authorized recruitment partner scope; first referral model; qualifying event/retention period; candidate segment focus; permitted integrations.
+
