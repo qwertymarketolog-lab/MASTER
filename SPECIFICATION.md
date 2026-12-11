@@ -148,3 +148,8 @@ The first employer pilot uses **several segments**, not a single-industry depend
 Employer journey: identity/authority verification, scoped workspace roles, authorized vacancy source, complete versioned terms, applications, hiring stages and verified outcome. Candidate journey: no-CV structured profile, explicit data-sharing choices, status tracking, correction, withdrawal and reporting. Referrer journey: employer-authorized program, versioned terms, transparent attribution, qualifying event, evidence, appeal and reviewed reward route.
 
 MASTER must not expose candidate data to referrers, charge candidates to apply, sell candidate data, scrape unauthorized vacancies, promise hiring/rewards or automatically decide final hiring. Use manual review for employer/vacancy verification, hire confirmation and referral claims in MVP.
+
+
+## Foundation v1.4 — aggregator-first employment experience
+
+The employment entry point is a unified vacancy catalogue populated from approved official career pages, authorized APIs/ATS feeds, licensed distributors and other sources only where access and display are permitted. Employer registration or partnership is not a prerequisite for a sourced vacancy. Each listing shows source attribution, employer-as-published, verification/partner status separately, freshness and original application destination. Default MVP application route is outbound to the original employer/source ATS page. A click is not an application or hire. In-platform applications are optional only after explicit authorization and an approved applicant-data model. Ordinary sharing is not a paid referral. See VACANCY_AGGREGATION_ARCHITECTURE.md.
