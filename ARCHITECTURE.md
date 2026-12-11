@@ -82,3 +82,32 @@ Separate local development, test/CI, staging, and production. Production data mu
 ## 12. Architecture evolution
 
 Every material architecture choice is recorded in ARCHITECTURE_DECISIONS.md. Before changing a decision, use CHANGE_MANAGEMENT.md and inspect affected modules, data, APIs, security, legal obligations, integrations, tests, migration, and rollback. No new domain may require a rewrite of the shared core by default.
+
+
+## 13. Foundation v1.1 — infrastructure bounded contexts
+
+Add the following bounded modules to the modular monolith: Facility Management, Resource & Equipment Management, Availability & Capacity, Booking & Reservation, Access Management, Safety Operations, Maintenance & Incidents. These modules reuse Identity & Access, Parties & Organizations, Agreements, Evidence, Compliance, Audit and Financial Records.
+
+Booking must not be embedded in Orders or Payments. Resource access is granted by a dedicated, scoped authorization record after server-side policy and eligibility checks. Owner, operator, access provider and equipment owner are scoped Party relationships, not global account types.
+
+Do not introduce microservices, IoT, warehouse ERP or production planning for MVP. Detailed conceptual contracts are in SPACE_AND_EQUIPMENT_MODEL.md, BOOKING_AND_CAPACITY_MODEL.md and WORKSHOP_OPERATIONS_AND_SAFETY.md.
+
+
+## Foundation v1.2 — Employment & Referral bounded contexts
+
+Add Employment & Opportunity and Referral Management to the modular monolith. These modules reuse Identity & Access, Parties & Organizations, Evidence, Consent, Trust, Compliance, Audit, Notifications and Financial Records. Employer is an Organization/Party capability; candidate and referrer are existing Person/Party actors with scoped permissions, not new authentication types.
+
+Keep vacancy, application, hiring outcome, referral attribution and reward claim lifecycles separate from Order, Reservation and Payment. The employer controls hiring decisions. No unapproved scraping, access-control bypass, automated final candidate selection or reward payout is assumed for MVP. See EMPLOYMENT_AND_REFERRAL_ENGINE.md.
+
+## 12. Foundation v1.3 — employment-first, all-audience architecture
+
+The near-term priority is Engine C — Vacancy Aggregation, Employment & Referrals. MASTER serves **all categories of people**, from people with no profession/experience to qualified specialists. The vacancy catalogue may cover several segments incrementally. The earlier target of 3–5 verified employers across 2–3 segments (production/technical, logistics/warehouse, retail/service; office/digital/SME optional) is only an optional validation cohort for direct employer integrations, not a launch dependency or evidence of signed partnerships.
+
+Add bounded modules to the modular monolith: **Vacancy Aggregation** (source registry/rights policy, approved adapters, ingestion, normalization, deduplication, provenance, freshness, search and outbound redirects), with optional **Employment & Opportunity** (employer verification, authorized direct applications and hiring pipeline) and **Referral Management** (sponsor-authorized terms, opaque links, attribution, qualification and reward claims). Reuse Identity & Access, Parties & Organizations, Evidence, Consent/Legal Basis, Notifications, Audit, Compliance and Financial Records. Employer, candidate and referrer are scoped capabilities of existing actors, not new login principals. Preserve separate aggregates/state machines for VacancySource/VacancyRecord, JobApplication, ReferralRewardClaim, Order and Reservation. Employer controls hiring; MASTER facilitates and audits.
+
+See EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md for journeys, attribution precedence, role matrix, pilot and acceptance tests. Target design only; not implementation evidence.
+
+
+## Foundation v1.4 — aggregator-first source architecture
+
+Engine C is centred on Vacancy Aggregation: Source Registry/Rights Policy, source adapters/scheduler, ingestion queue, parser/normalizer, deduplication, provenance moderation, search/ranking, freshness/expiry and outbound redirect analytics. Employer Workspace and direct application are optional integration modules, not dependencies for catalogue inclusion. Sources include official employer career sites, authorized ATS/API/feed and licensed distributors subject to source-specific permission. Public accessibility is not permission to scrape or republish. Separate SourceOrganization, SourcePublisher, EmployerPartner and ReferralProgramSponsor. Default apply route is an outbound link. Direct application requires explicit authorization and reviewed data sharing. Ordinary sharing is not a paid referral. See VACANCY_AGGREGATION_ARCHITECTURE.md.

@@ -58,3 +58,83 @@ This file maps requirements to design locations and future verification evidence
 | GOV-002 | CI evidence is tied to exact commit | CHANGE_MANAGEMENT §4–5 | CI run/job/artifact references | ACCEPTED |
 
 **Status meanings:** PROPOSED = requirement defined, implementation absent; BLOCKED = dependent legal/provider decision unresolved; ACCEPTED = governance rule approved. PASS at design review means the principle is accepted, not that a requirement is implemented or verified. Do not mark IMPLEMENTED or VERIFIED without fresh evidence.
+
+
+## Foundation v1.1 requirements (documentation baseline)
+
+| ID | Requirement | Design reference | Verification evidence | Status |
+|---|---|---|---|---|
+| F11-01 | Engine A and Engine B have separate workflows and unit economics | MASTER_DUAL_ENGINE_ECONOMICS.md | Cross-document and KPI review | PROPOSED |
+| F11-02 | Shared Party/identity model is reused; no duplicate user type | SPACE_AND_EQUIPMENT_MODEL.md; IDENTITY_AND_ORGANIZATION_MODEL.md | Schema/authorization review | PROPOSED |
+| F11-03 | Facility owner, operator and access provider are distinct scoped Party roles | SPACE_AND_EQUIPMENT_MODEL.md | Role matrix and evidence review | PROPOSED |
+| F11-04 | Resource is distinct from EquipmentAsset | SPACE_AND_EQUIPMENT_MODEL.md | ER model and examples | PROPOSED |
+| F11-05 | Facility → SpaceZone → Resource is consistent | SPACE_AND_EQUIPMENT_MODEL.md | Data/API review | PROPOSED |
+| F11-06 | Booking lifecycle is independent of Order and Payment | BOOKING_AND_CAPACITY_MODEL.md | State-machine contract tests | PROPOSED |
+| F11-07 | Exclusive resource slots cannot be double-booked | BOOKING_AND_CAPACITY_MODEL.md | Concurrent integration test | PROPOSED |
+| F11-08 | Capacity-limited resources cannot oversell | BOOKING_AND_CAPACITY_MODEL.md | Concurrent allocation test | PROPOSED |
+| F11-09 | HOLD expiry and idempotency are reliable | BOOKING_AND_CAPACITY_MODEL.md | Retry/expiry tests | PROPOSED |
+| F11-10 | Access requires reservation, policy and eligibility | BOOKING_AND_CAPACITY_MODEL.md; SECURITY.md | Authorization matrix tests | PROPOSED |
+| F11-11 | Safety briefing/credentials are resource-specific | WORKSHOP_OPERATIONS_AND_SAFETY.md | Policy and test evidence | PROPOSED |
+| F11-12 | Inspection, maintenance and incident can block a resource | WORKSHOP_OPERATIONS_AND_SAFETY.md | State-transition tests | PROPOSED |
+| F11-13 | Owner/operator duties are reviewed per site | BUSINESS_AND_LEGAL_MODEL.md | Written legal/operational matrix | BLOCKED |
+| F11-14 | No wallet, escrow or automatic damage debit is introduced | PAYMENT_MODEL.md; TRANSACTION_FINANCIAL_MODEL.md | Legal/provider/accounting review | PROPOSED |
+| F11-15 | Relevant Russian legal applicability is assessed on actual flows | BUSINESS_AND_LEGAL_MODEL.md | Written Russian legal opinion | BLOCKED |
+| F11-16 | MVP uses a bounded partner-resource experiment | ROADMAP.md; FOUNDATION_V1_1_ADDENDUM.md | Approved pilot scope and stop criteria | PROPOSED |
+| F11-17 | Open founder decisions are resolved before affected features launch | FOUNDATION_V1_1_ADDENDUM.md | Recorded decisions | BLOCKED |
+| F11-18 | Requirements map to implementation and reproducible verification | CHANGE_MANAGEMENT.md | Traceability and CI/test evidence | NOT IMPLEMENTED |
+
+The checklist in F11_ACCEPTANCE_CHECKLIST.md is NOT EXECUTED. A proposed design row is not implementation or verification evidence.
+
+
+## Foundation v1.2 employment and referral requirements
+
+| ID | Requirement | Design reference | Verification evidence | Status |
+|---|---|---|---|---|
+| F12-01 | Engine C is distinct from service Orders and resource Reservations | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Domain/state review | PROPOSED |
+| F12-02 | Employer organization and representative are verified | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Evidence-backed onboarding review | BLOCKED |
+| F12-03 | Vacancy type and material terms are explicit/versioned | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Vacancy contract tests | PROPOSED |
+| F12-04 | Candidate can apply using structured skills without mandatory CV | EMPLOYMENT_AND_REFERRAL_ENGINE.md | UX acceptance test | PROPOSED |
+| F12-05 | Employer controls hiring decision; MASTER does not guarantee placement | SPECIFICATION.md | UX/legal review | PROPOSED |
+| F12-06 | Candidate data is purpose-limited and Party-scoped | SECURITY.md; DATA_MODEL.md | Access-control and privacy tests | NOT IMPLEMENTED |
+| F12-07 | Referral program has signed terms and defined qualifying event | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Employer contract and event evidence | BLOCKED |
+| F12-08 | Referral attribution is auditable and resistant to duplicates/fraud | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Abuse-case and integration tests | NOT IMPLEMENTED |
+| F12-09 | No candidate-paid application fee or candidate-data sale | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Contract, UX and policy review | PROPOSED |
+| F12-10 | Recruitment, labour, privacy, tax and payment applicability reviewed | BUSINESS_AND_LEGAL_MODEL.md | Written Russian legal opinion | BLOCKED |
+| F12-11 | Employer MVP is direct/authorized, limited and manually verified | ROADMAP.md | Pilot scope and source authorization | PROPOSED |
+| F12-12 | Hiring funnel reports actual hires, not clicks/CVs | MASTER_DUAL_ENGINE_ECONOMICS.md | Metric definitions and source reconciliation | PROPOSED |
+
+These requirements are documentation-level proposals. No employer, vacancy, referral payout, implementation or hiring result is VERIFIED by this table.
+
+## Foundation v1.3 — scenario and test coverage
+
+| ID | Requirement | Design / test reference | Evidence | Status |
+|---|---|---|---|---|
+| F13-01 | All candidate categories supported, including no experience and qualified specialists | EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md; CAN-01…CAN-09 | UX tests across personas | NOT VERIFIED |
+| F13-02 | Pilot spans several employer segments but remains bounded | EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md; OPS-02 | Verified employer cohort | NOT VERIFIED |
+| F13-03 | Employer identity and representative authority precede publication | EMP-01…EMP-03 | Verification/access tests | NOT VERIFIED |
+| F13-04 | Vacancy provenance and material terms are verified/versioned | EMP-04…EMP-07 | Vacancy workflow tests | NOT VERIFIED |
+| F13-05 | Candidate consent, correction, withdrawal and privacy enforced | CAN-01…CAN-07; SYS-03/SYS-06 | Privacy/security tests | NOT VERIFIED |
+| F13-06 | Referrer cannot access candidate private data | REF-10 | Authorization test | NOT VERIFIED |
+| F13-07 | Attribution conflicts resolved under disclosed terms | REF-04…REF-06; REF-11 | Attribution tests | NOT VERIFIED |
+| F13-08 | Reward depends on verified qualifying event and approved payout route | REF-08…REF-12 | Employer evidence/finance reconciliation | BLOCKED |
+| F13-09 | Cross-engine state/data boundaries remain separate | SYS-07 | Domain/API tests | NOT VERIFIED |
+| F13-10 | Hiring funnel/economics reported by segment | OPS-03 and scorecard | Reconciled analytics | NOT VERIFIED |
+| F13-11 | Legal, privacy, security and operational gates pass before launch | Launch blockers in test matrix | Written approvals/runbooks | BLOCKED |
+
+F13 tests are specifications and remain NOT RUN until executed against an implementation. No pass or employer result is implied.
+
+
+## Foundation v1.4 — aggregator requirements
+
+| ID | Requirement | Design reference | Verification evidence | Status |
+|---|---|---|---|---|
+| AGG-01 | Approved sourced vacancies can appear without employer registration | VACANCY_AGGREGATION_ARCHITECTURE.md §§1–2 | Source-origin integration test | NOT VERIFIED |
+| AGG-02 | Access/display rights recorded per source | §§3, 11 | Source registry review/audit | BLOCKED |
+| AGG-03 | Every listing has provenance, source label and freshness | §§4–7 | Ingestion/UI tests | NOT VERIFIED |
+| AGG-04 | Publisher, employer and MASTER partner are distinct | §§2, 5 | Domain/UI tests | NOT VERIFIED |
+| AGG-05 | Default apply route opens original destination | §6 | Redirect integration test | NOT VERIFIED |
+| AGG-06 | In-platform application requires explicit authorization | §6 | Authorization/data-flow test | NOT VERIFIED |
+| AGG-07 | Duplicate, stale, closed and withdrawn vacancies handled | §§4, 7 | Ingestion lifecycle tests | NOT VERIFIED |
+| AGG-08 | Ordinary sharing creates no paid referral entitlement | §8 | Referral boundary tests | NOT VERIFIED |
+| AGG-09 | Paid referral requires sponsor authority and qualifying evidence | §8 | Program authorization tests | BLOCKED |
+| AGG-10 | No unsupported partner/endorsement claims | §§2, 7 | Moderation tests | NOT VERIFIED |

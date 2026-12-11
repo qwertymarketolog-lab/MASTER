@@ -102,3 +102,54 @@ No custom bank/payment wallet, no storage of card data, no passport-scan archive
 ## 17. Launch gates
 
 Pilot launch requires approved legal/business model, reviewed privacy notices and contracts, confirmed payment and receipt responsibilities, security review, incident/backup procedures, provider eligibility rules, complaint handling, support ownership, and successful end-to-end tests. Identity/account linking, authorization, and cross-tenant isolation tests are required before exposing multi-Party or Organization workflows. UNKNOWN means HOLD, not approval.
+
+
+## 18. Foundation v1.1 — infrastructure and production access
+
+MASTER has two independent economic engines: (A) services and orders; (B) access to facilities, workstations, equipment and production capacity. They share identity, Party, agreements, evidence, trust, compliance and audit capabilities, but do not share one generic lifecycle.
+
+A user may discover a service provider, accept an order, and separately reserve a partner resource. A reservation is not an Order subtype and does not prove payment. The user journey for infrastructure is: discover facility/resource → review operator, capability, restrictions and rate → request/hold slot → receive confirmation → satisfy access prerequisites → check in/use/check out → inspection/incident handling → close reservation.
+
+The initial infrastructure experiment is partner-first and manually operated. No production category is preselected. See SPACE_AND_EQUIPMENT_MODEL.md, BOOKING_AND_CAPACITY_MODEL.md and WORKSHOP_OPERATIONS_AND_SAFETY.md. Four unresolved founder choices and the pilot gates are recorded in FOUNDATION_V1_1_ADDENDUM.md.
+
+
+## Foundation v1.2 — employment-first product direction
+
+MASTER's primary user-facing promise is to widen access to legitimate work and earning opportunities. The next product priority is Engine C — Employment and Referrals. Engine A (services/orders) and Engine B (infrastructure/production access) remain separate complementary engines. This is a prioritization change, not a claim that employment opportunities or employer partnerships already exist.
+
+The first screen should help a person express what work they seek, what they can do today, their experience (including no experience), availability and location/remote preferences. A CV is not the only acceptable entry path. The platform may route a person to entry-level vacancies, employer training, supervised practice, skill development, service orders or access to production resources. MASTER offers access to opportunities; it does not guarantee hiring or income.
+
+### Employment journey
+
+1. Discover vacancies from approved sources by role, location, schedule, experience, compensation and engagement type; public catalogue browsing does not require employer onboarding.
+2. Review employer-as-published, source publisher, verification/partner status, duties, terms, freshness and original application destination as separate facts.
+3. Follow the default outbound route to the original employer/source application page. A click is not an application, and MASTER does not infer application or hiring outcomes from a redirect.
+4. Create a minimal candidate profile only for features that need it. For an explicitly authorized in-platform application, show the data recipient and purpose-specific notice/choice before sharing a structured profile; attach a CV only where useful/required and disclosed.
+5. Where the application is handled in an authorized integration, communicate/interview with the employer; employer alone controls selection and hiring.
+6. Where a vacancy has an authorized referral program, share or use a scoped referral link and review its terms and qualifying event. Ordinary sharing creates no reward entitlement.
+7. Track an in-platform application and, where applicable, referral attribution/reward decision separately; do not invent status for outbound applications.
+
+### Opportunity type boundary
+
+Every opportunity distinguishes employment, temporary/shift work, training/apprenticeship, internship, contractor service, project gig and volunteering. Contractor work is not labelled employment; training is not represented as guaranteed hiring. Each type has distinct terms, contract and legal review.
+
+### Employer journey
+
+Optional employer integration: organization and representative are verified; employer-authorized feed/workspace and applicant-data terms are reviewed; applicants are received in a Party-scoped employer workspace only where direct application is authorized; hiring stages and outcomes are recorded with audit. This workflow is not required for a sourced vacancy to appear in the catalogue. MASTER facilitates the workflow and does not become the employer by virtue of listing a vacancy.
+
+Detailed states, API, data entities, referral attribution and legal/operational gates are in EMPLOYMENT_AND_REFERRAL_ENGINE.md.
+
+## Foundation v1.3 — all-audience, multi-segment employment pilot
+
+MASTER is open to **all categories of people**: people without a profession or experience, entry-level candidates, career changers, skilled workers, specialists and professionals. Onboarding is progressive and CV-optional. The product helps each person find a realistic next earning opportunity without guaranteeing employment or income.
+
+The vacancy catalogue covers several employment segments and regions incrementally, for candidates from no experience to qualified specialists. The earlier target of 3–5 verified employers across 2–3 segments (production/technical, logistics/warehouse and retail/service; office/digital/SME optional) is retained only as a possible validation cohort for optional direct employer integrations. Under the aggregator-first decision in ADR-2026-019, that cohort is not a launch dependency and no partnership is implied.
+
+Source journey: source rights and access method are reviewed before ingestion; every listing retains provenance, permitted fields, freshness and destination. Employer journey is optional: identity/authority verification and scoped workspace roles apply only where an employer chooses a direct integration or authorized application workflow. Candidate journey: public discovery first, clear source and terms, outbound application by default; purpose-specific data-sharing choices only for authorized in-platform applications. Referrer journey: organic sharing by default; paid referral only under a sponsor-authorized program with versioned terms, transparent attribution, qualifying evidence and reviewed reward route.
+
+MASTER must not expose candidate data to referrers, charge candidates to apply, sell candidate data, bypass source access controls, republish without rights, promise hiring/rewards or automatically decide final hiring. Apply source-specific rights review and provenance/freshness moderation to aggregator listings. Use manual review for optional employer identity/authority claims, authorized hiring confirmation and referral claims. No employer partnership count is a catalogue launch gate.
+
+
+## Foundation v1.4 — aggregator-first employment experience
+
+The employment entry point is a unified vacancy catalogue populated from approved official career pages, authorized APIs/ATS feeds, licensed distributors and other sources only where access and display are permitted. Employer registration or partnership is not a prerequisite for a sourced vacancy. Each listing shows source attribution, employer-as-published, verification/partner status separately, freshness and original application destination. Default MVP application route is outbound to the original employer/source ATS page. A click is not an application or hire. In-platform applications are optional only after explicit authorization and an approved applicant-data model. Ordinary sharing is not a paid referral. See VACANCY_AGGREGATION_ARCHITECTURE.md.

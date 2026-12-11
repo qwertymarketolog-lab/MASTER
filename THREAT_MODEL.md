@@ -31,3 +31,31 @@ Customer/provider devices ↔ public frontend; frontend ↔ backend; backend ↔
 
 ## Required pre-launch work
 Assign likelihood/impact and owner; document mitigations and residual risk; test authorization and upload controls; review vendors; exercise incident response; restore from backup; independently assess high-risk findings. An unassessed high-risk threat blocks launch.
+
+
+## Foundation v1.1 — additional threats
+
+| Threat | Impact | Required controls |
+|---|---|---|
+| Double booking / capacity oversell | Conflicting access, unsafe crowding, refunds and disputes | Transactional allocation, capacity invariants, idempotency and concurrent tests |
+| Unauthorized disclosure of access instructions | Physical intrusion or property loss | Booking-scoped grants, delayed disclosure, audit and revocation |
+| False facility ownership/operator claim | Unauthorized access, liability and loss | Evidence-backed onboarding and periodic revalidation |
+| Unsafe/defective equipment remains bookable | Injury or property damage | Maintenance/incident lockout, inspections and human clearance |
+| Stale safety credential or briefing | Unqualified/unauthorized use | Resource-specific prerequisite evaluation and expiry |
+| Malicious damage claim or automatic debit | Financial loss and unfair treatment | Pre/post condition evidence, human review, no automatic charge |
+| Partner/operator outage or withdrawal | Cancelled bookings and stranded users | Status monitoring, partner contact, cancellation/contingency process |
+
+
+## Foundation v1.2 — employment and referral threats
+
+| Threat | Impact | Required controls |
+|---|---|---|
+| Fake employer or vacancy | Fraud, candidate harm, reputational loss | Employer/representative verification, source evidence, report/suspend workflow |
+| Candidate data exposed to unrelated employer/referrer | Privacy harm and legal exposure | Purpose limitation, Party-scoped access, consent/notice, audit |
+| Misleading salary or engagement type | Candidate deception and disputes | Versioned vacancy terms, material-change notification, moderation |
+| Referral attribution manipulation | Fraudulent reward claims | Opaque revocable links, duplicate rules, employer confirmation, evidence |
+| Discriminatory or opaque matching | Unfair exclusion and legal/reputation risk | Explainability, human review, protected-trait restrictions, appeal |
+| Candidate charged to apply | Financial exploitation | Explicit prohibition, monitoring, report and employer suspension |
+| Unauthorized vacancy scraping | Contract/IP/data misuse | Authorized sources and integration review |
+| False hiring confirmation / reward payout | Financial loss | Authenticated employer evidence, manual approval, payout reconciliation |
+

@@ -56,3 +56,23 @@ Before launch: threat-model review, dependency scan, static analysis, authorizat
 ## 9. Secure failure behavior
 
 Provider outages, invalid signatures, authorization ambiguity, stale membership, missing authority, inconsistent payment status, and insufficient evidence fail closed for consequential actions. Do not silently downgrade identity, payment, or expert-review assurance.
+
+
+## Foundation v1.1 — physical resource and booking controls
+
+Treat facility access, exact access instructions, resource availability, safety credentials and incident records as sensitive operational data. Enforce Party-scoped authorization server-side across APIs, search, exports, notifications, background jobs and object storage. Reveal exact entry/access details only to an authorized confirmed reservation at the approved time.
+
+Reservation allocation must be transactional and idempotent; frontend availability checks are not concurrency controls. Access grants must be scoped to a reservation, resource, person/acting Party, allowed actions and validity interval, and must be revocable. A confirmed reservation never overrides maintenance lockout, incident suspension or missing safety prerequisites. Log grant, revoke, check-in/out and operator override events.
+
+
+## Foundation v1.2 — candidate and employer data
+
+Treat CVs, contact details, application status, interview notes, hiring outcomes, referral attribution and employer verification evidence as purpose-limited personal/operational data. Apply Party- and vacancy-scoped authorization across APIs, search, exports, notifications, background jobs and object storage. A referrer must not see private candidate data or application outcomes unless the candidate and program terms explicitly authorize a narrowly defined disclosure and the legal basis is reviewed.
+
+Public vacancy search must never expose candidate profiles. Employer membership/representation revocation immediately affects future access; audit historical actions. Provide retention, correction and deletion workflows subject to approved legal holds. Referral links must be opaque, revocable and must not encode candidate identity.
+
+
+
+## Foundation v1.4 — source ingestion security
+
+Source adapters use least-privilege credentials, scoped tokens and per-source rate limits; secrets never reach clients or logs. Treat fetched pages/feeds as untrusted: sanitize markup, validate URLs and redirects, defend against SSRF, malicious attachments, parser exploits and poisoned feeds. Restrict outbound fetches to approved domains and block private/link-local destinations. Preserve provenance and adapter version. Apply rights-based retention, takedown propagation and cache/index invalidation. Separate public vacancy fields from candidate application data. Never bypass CAPTCHA, authentication or anti-bot controls.

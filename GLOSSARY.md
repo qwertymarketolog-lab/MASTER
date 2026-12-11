@@ -51,3 +51,21 @@
 - A Service Account is a non-human Account and does not require a Person. It receives narrowly scoped machine permissions and explicit owner/operator attribution.
 - Historical ActingPartySnapshots must survive lawful Person pseudonymization through a minimal tombstone/reference where retention is legally justified; deletion and retention policy must be approved per data category.
 - MVP permits one active Account per Person. Account merging is a later, separately reviewed capability.
+
+
+## Foundation v1.1 terms
+
+| Term | Definition | Must not be confused with |
+|---|---|---|
+| Facility | Physical site or separately managed location containing zones/resources. | Party or listing |
+| SpaceZone | Logical/physical subdivision of a Facility. | Resource |
+| Resource | Bookable capability such as room, workstation, tool set or machine slot. | EquipmentAsset |
+| EquipmentAsset | Individually inventoried physical item with owner, condition and maintenance history. | Bookable capacity |
+| Workstation | Resource configured as a work position, potentially combining assets. | Single machine |
+| ProductionCapacity | Measurable capacity unit, e.g. machine-hours or supervised slots. | Financial balance |
+| FacilityPartyRole | Time-bounded role of a Party in relation to a Facility. | Global user role |
+| Reservation / Booking | Time-bounded allocation of a Resource or capacity. | Service Order or Payment |
+| ResourceAccessGrant | Scoped, time-limited permission to use a Resource. | Reservation itself |
+| Operator | Party actually operating a facility/resource under the relevant facts and arrangements. | Owner by default |
+| ResourceCondition | Recorded operational condition of a resource/asset. | BookingStatus |
+
