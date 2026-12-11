@@ -55,3 +55,12 @@ A listing or partner agreement does not itself prove title, authority to grant a
 
 Before any pilot, obtain a site-specific Russian legal review of rights to premises/equipment, consumer and civil-law terms, tax/receipt/payment roles and applicability of relevant legislation, plus an operational safety review. Consider 289-FZ, 103-FZ, 54-FZ, 152-FZ, 161-FZ, 115-FZ, NPD rules, consumer protection, occupational safety, fire safety and manufacturer restrictions only as applicable to the actual model. This document does not decide applicability.
 
+
+## Foundation v1.2 — employment, recruitment and referrals
+
+Employment opportunities introduce legal and operational roles distinct from service-provider Orders. Identify the actual employer, authorized representative, recruitment/intermediation role (if any), hiring decision-maker, data controller/processor roles, referral-program sponsor/payer and reward beneficiary. A vacancy listing does not make MASTER the employer; a disclaimer does not eliminate duties created by actual conduct.
+
+Before public operation, qualified Russian counsel must assess whether the exact activity constitutes employment placement/recruitment services and whether rules for private employment agencies or other intermediaries, registration/accreditation/licensing/notifications or special contracts apply. Review Labour Code and civil-law boundaries between employment, contractor services, temporary staffing, internships and training; candidate personal data and transfers; vacancy advertising/disclosures; equal opportunity/anti-discrimination; referral reward tax treatment; agency/commission and payment/fiscalization flows. Do not assume applicability or exemption without written analysis.
+
+Employer controls selection and hiring. Candidate data is shared only for disclosed purposes and appropriate legal basis/notice. Referrers do not automatically gain access to application status or hiring outcome. No candidate application fee, wage deduction or referral payout is enabled by this model. See EMPLOYMENT_AND_REFERRAL_ENGINE.md.
+
