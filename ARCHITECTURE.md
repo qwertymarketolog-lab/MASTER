@@ -92,3 +92,10 @@ Booking must not be embedded in Orders or Payments. Resource access is granted b
 
 Do not introduce microservices, IoT, warehouse ERP or production planning for MVP. Detailed conceptual contracts are in SPACE_AND_EQUIPMENT_MODEL.md, BOOKING_AND_CAPACITY_MODEL.md and WORKSHOP_OPERATIONS_AND_SAFETY.md.
 
+
+## Foundation v1.2 — Employment & Referral bounded contexts
+
+Add Employment & Opportunity and Referral Management to the modular monolith. These modules reuse Identity & Access, Parties & Organizations, Evidence, Consent, Trust, Compliance, Audit, Notifications and Financial Records. Employer is an Organization/Party capability; candidate and referrer are existing Person/Party actors with scoped permissions, not new authentication types.
+
+Keep vacancy, application, hiring outcome, referral attribution and reward claim lifecycles separate from Order, Reservation and Payment. The employer controls hiring decisions. No vacancy scraping, automated final candidate selection or reward payout is assumed for MVP. See EMPLOYMENT_AND_REFERRAL_ENGINE.md.
+
