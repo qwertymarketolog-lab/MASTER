@@ -64,3 +64,10 @@ Treat facility access, exact access instructions, resource availability, safety 
 
 Reservation allocation must be transactional and idempotent; frontend availability checks are not concurrency controls. Access grants must be scoped to a reservation, resource, person/acting Party, allowed actions and validity interval, and must be revocable. A confirmed reservation never overrides maintenance lockout, incident suspension or missing safety prerequisites. Log grant, revoke, check-in/out and operator override events.
 
+
+## Foundation v1.2 — candidate and employer data
+
+Treat CVs, contact details, application status, interview notes, hiring outcomes, referral attribution and employer verification evidence as purpose-limited personal/operational data. Apply Party- and vacancy-scoped authorization across APIs, search, exports, notifications, background jobs and object storage. A referrer must not see private candidate data or application outcomes unless the candidate and program terms explicitly authorize a narrowly defined disclosure and the legal basis is reviewed.
+
+Public vacancy search must never expose candidate profiles. Employer membership/representation revocation immediately affects future access; audit historical actions. Provide retention, correction and deletion workflows subject to approved legal holds. Referral links must be opaque, revocable and must not encode candidate identity.
+
