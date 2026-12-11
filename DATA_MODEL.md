@@ -123,3 +123,8 @@ Conceptual additions (not a frozen schema): EmployerProfile, EmployerVerificatio
 
 Reuse Account, Person, Party, Organization, Membership, Representation, Evidence, ConsentOrLegalBasisRecord, AuditEvent, NotificationDelivery and PaymentReference. Employer is not a new identity principal. Candidate application is independent of Order and Reservation. Referral reward claims are not wallet balances and must reference employer terms, qualifying evidence and approved payout records. Candidate CV/application data is purpose-limited and separately access-controlled. See EMPLOYMENT_AND_REFERRAL_ENGINE.md.
 
+
+
+## Foundation v1.4 — vacancy aggregation entities
+
+Conceptual additions: VacancySource, SourceRegistryEntry, SourcePermissionEvidence, SourceAdapter, SourceFetchRun, SourcePayloadReference, VacancyRecord, VacancyVersion, VacancyNormalization, VacancyDeduplicationCluster, VacancyFreshnessEvent, VacancyModerationCase, OutboundRedirectEvent, SourceTakedownRequest and ApplyRoute. Keep source publisher, employer-as-published, verified employer Organization, MASTER partner Organization and referral sponsor as distinct references/statuses. Source provenance and permission policy are mandatory for publication. Store raw source payload only where rights/retention allow. Default apply route is external; candidate application records exist only for authorized in-platform submissions. Ordinary share events do not create paid ReferralAttribution or reward claims.
