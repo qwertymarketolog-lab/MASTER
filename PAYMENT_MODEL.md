@@ -37,3 +37,11 @@ See TRANSACTION_FINANCIAL_MODEL.md for the proposed PartyType × TaxStatus × Pa
 
 ## 10. Merchant / supplier model decision gate
 See ADR-2026-011 and TRANSACTION_FINANCIAL_MODEL.md §2. No customer-facing supplier/MoR model has been selected. Executor-as-contracting-supplier is only a hypothesis for legal/provider review, not an approved MVP decision. Do not equate it with MASTER being a statutory payment agent. Live PaymentIntent creation and money movement remain blocked pending written legal, provider, accounting and fiscalization approvals.
+
+
+## 11. Infrastructure bookings and fees — v1.1
+
+A Reservation does not itself create a PaymentIntent, prove settlement or authorize MASTER to collect/hold funds. The access provider, contracting Party, payer, beneficiary, receipt issuer and platform's fee recipient must be resolved for each approved scenario.
+
+Potential commercial units include hour, shift, day, month, package or subscription. Freeze the rate and terms at confirmation. Any deposit, cancellation fee, damage charge, operator fee, consumable charge or split settlement requires separate contract, legal, provider, fiscalization and accounting review. No automatic damage debit, wallet, escrow or custody model is introduced by the booking design.
+
