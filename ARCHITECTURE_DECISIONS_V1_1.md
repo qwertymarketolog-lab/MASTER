@@ -89,3 +89,17 @@
 - **Supersedes:** The employer-onboarding-first MVP sequence in earlier Engine C text and the bounded employer cohort as a launch dependency. It does not remove employer integrations where explicitly authorized.
 - **Evidence:** Founder clarification recorded in project conversation on 2026-12-11.
 - **Approval required:** Product owner; technical/security/data review; source-specific legal review before each source activation.
+
+
+## ADR-2026-020 — Shared Opportunity Projection and Separate Domain Lifecycles
+
+- **Status:** PROPOSED — platform design rule; implementation and schema remain unverified.
+- **Date:** 2026-12-12
+- **Context:** MASTER serves several distinct earning and participation scenarios: vacancies from known brands and enterprises, independent services/orders, access to facilities/equipment, and later project participation. A single universal transaction or opportunity aggregate would conflate source rights, employment applications, service agreements, physical reservations, access permissions and financial states.
+- **Decision proposal:** Keep each domain's write model, ownership, permissions, evidence and state machine independent. A shared **Opportunity** concept may exist only as a read/search/recommendation projection that references its source domain record and exposes a normalized discovery view. It must not become the authoritative owner of vacancy, order, reservation, application, referral or payment state. Search results must preserve the source type, provenance, freshness, access policy and destination-specific action.
+- **Domain boundaries:** (1) Vacancy aggregation and optional authorized employment/referral workflows; (2) Service Request/Offer/Agreement/Order; (3) Facility/Resource/Reservation/Access; (4) Project/Participation as a later bounded domain. No cross-domain lifecycle is inferred from a shared card, search result or recommendation.
+- **Alternatives:** One generic Opportunity aggregate with polymorphic status; one generic Order for every transaction; separate unrelated applications with duplicated identity. Rejected because the first two erase legal/operational differences and the third duplicates shared identity, trust and access controls.
+- **Consequences:** A common discovery experience remains possible while domain services retain authoritative records. Projection updates must be idempotent, rebuildable and traceable to source records; stale or inaccessible source records must not appear as actionable. Cross-domain analytics must not rewrite source truth.
+- **Impact:** ARCHITECTURE.md, DATA_MODEL.md, SPECIFICATION.md, search/indexing, authorization, audit, analytics and future API contracts.
+- **Evidence:** Product and architecture direction recorded in the MASTER project discussion on 2026-12-11/12; current target domains are documented in DATA_MODEL.md, EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md, BOOKING_AND_CAPACITY_MODEL.md and VACANCY_AGGREGATION_ARCHITECTURE.md. No schema, implementation or test evidence is claimed.
+- **Approval required:** Product owner; technical/data/security review; domain-specific legal review before each workflow is activated.
