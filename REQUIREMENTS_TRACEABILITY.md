@@ -58,3 +58,30 @@ This file maps requirements to design locations and future verification evidence
 | GOV-002 | CI evidence is tied to exact commit | CHANGE_MANAGEMENT §4–5 | CI run/job/artifact references | ACCEPTED |
 
 **Status meanings:** PROPOSED = requirement defined, implementation absent; BLOCKED = dependent legal/provider decision unresolved; ACCEPTED = governance rule approved. PASS at design review means the principle is accepted, not that a requirement is implemented or verified. Do not mark IMPLEMENTED or VERIFIED without fresh evidence.
+
+
+## Foundation v1.1 requirements (documentation baseline)
+
+| ID | Requirement | Design reference | Verification evidence | Status |
+|---|---|---|---|---|
+| F11-01 | Engine A and Engine B have separate workflows and unit economics | MASTER_DUAL_ENGINE_ECONOMICS.md | Cross-document and KPI review | PROPOSED |
+| F11-02 | Shared Party/identity model is reused; no duplicate user type | SPACE_AND_EQUIPMENT_MODEL.md; IDENTITY_AND_ORGANIZATION_MODEL.md | Schema/authorization review | PROPOSED |
+| F11-03 | Facility owner, operator and access provider are distinct scoped Party roles | SPACE_AND_EQUIPMENT_MODEL.md | Role matrix and evidence review | PROPOSED |
+| F11-04 | Resource is distinct from EquipmentAsset | SPACE_AND_EQUIPMENT_MODEL.md | ER model and examples | PROPOSED |
+| F11-05 | Facility → SpaceZone → Resource is consistent | SPACE_AND_EQUIPMENT_MODEL.md | Data/API review | PROPOSED |
+| F11-06 | Booking lifecycle is independent of Order and Payment | BOOKING_AND_CAPACITY_MODEL.md | State-machine contract tests | PROPOSED |
+| F11-07 | Exclusive resource slots cannot be double-booked | BOOKING_AND_CAPACITY_MODEL.md | Concurrent integration test | PROPOSED |
+| F11-08 | Capacity-limited resources cannot oversell | BOOKING_AND_CAPACITY_MODEL.md | Concurrent allocation test | PROPOSED |
+| F11-09 | HOLD expiry and idempotency are reliable | BOOKING_AND_CAPACITY_MODEL.md | Retry/expiry tests | PROPOSED |
+| F11-10 | Access requires reservation, policy and eligibility | BOOKING_AND_CAPACITY_MODEL.md; SECURITY.md | Authorization matrix tests | PROPOSED |
+| F11-11 | Safety briefing/credentials are resource-specific | WORKSHOP_OPERATIONS_AND_SAFETY.md | Policy and test evidence | PROPOSED |
+| F11-12 | Inspection, maintenance and incident can block a resource | WORKSHOP_OPERATIONS_AND_SAFETY.md | State-transition tests | PROPOSED |
+| F11-13 | Owner/operator duties are reviewed per site | BUSINESS_AND_LEGAL_MODEL.md | Written legal/operational matrix | BLOCKED |
+| F11-14 | No wallet, escrow or automatic damage debit is introduced | PAYMENT_MODEL.md; TRANSACTION_FINANCIAL_MODEL.md | Legal/provider/accounting review | PROPOSED |
+| F11-15 | Relevant Russian legal applicability is assessed on actual flows | BUSINESS_AND_LEGAL_MODEL.md | Written Russian legal opinion | BLOCKED |
+| F11-16 | MVP uses a bounded partner-resource experiment | ROADMAP.md; FOUNDATION_V1_1_ADDENDUM.md | Approved pilot scope and stop criteria | PROPOSED |
+| F11-17 | Open founder decisions are resolved before affected features launch | FOUNDATION_V1_1_ADDENDUM.md | Recorded decisions | BLOCKED |
+| F11-18 | Requirements map to implementation and reproducible verification | CHANGE_MANAGEMENT.md | Traceability and CI/test evidence | NOT IMPLEMENTED |
+
+The checklist in F11_ACCEPTANCE_CHECKLIST.md is NOT EXECUTED. A proposed design row is not implementation or verification evidence.
+
