@@ -64,3 +64,8 @@ Before public operation, qualified Russian counsel must assess whether the exact
 
 Employer controls selection and hiring. Candidate data is shared only for disclosed purposes and appropriate legal basis/notice. Referrers do not automatically gain access to application status or hiring outcome. No candidate application fee, wage deduction or referral payout is enabled by this model. See EMPLOYMENT_AND_REFERRAL_ENGINE.md.
 
+
+
+## Foundation v1.4 — vacancy aggregation and source rights
+
+Public visibility of a vacancy does not by itself establish a right to automated collection, database extraction, republication, logo use, storage or commercial redistribution. Assess each source's terms, license, API/feed contract, copyright/database rights, attribution/display restrictions, rate limits, retention and takedown obligations. Default to source link and minimal permitted metadata when display rights are unclear; suspend ingestion when permission is unclear or withdrawn. Distinguish source publisher, named employer, verified employer and MASTER contractual partner. Do not imply endorsement. Counsel must assess advertising, personal-data, intermediary/recruitment, redirect analytics and referral/payment implications for the actual workflow.
