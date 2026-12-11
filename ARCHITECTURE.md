@@ -99,3 +99,10 @@ Add Employment & Opportunity and Referral Management to the modular monolith. Th
 
 Keep vacancy, application, hiring outcome, referral attribution and reward claim lifecycles separate from Order, Reservation and Payment. The employer controls hiring decisions. No vacancy scraping, automated final candidate selection or reward payout is assumed for MVP. See EMPLOYMENT_AND_REFERRAL_ENGINE.md.
 
+## 12. Foundation v1.3 — employment-first, all-audience architecture
+
+The near-term priority is Engine C — Employment & Referrals. MASTER serves **all categories of people**, from people with no profession/experience to qualified specialists. The initial employer pilot is **multi-segment but bounded**: 3–5 verified employers across 2–3 segments, initially production/technical, logistics/warehouse and retail/service; office/digital/SME only where a real responsive employer exists. This is a pilot hypothesis, not a restriction or evidence of signed partnerships.
+
+Add two bounded modules to the modular monolith: **Employment & Opportunity** (employer verification, vacancy publication/versioning, candidate profiles, applications and hiring pipeline) and **Referral Management** (authorized program terms, opaque links, attribution, qualification, reward claims and payout references). Reuse Identity & Access, Parties & Organizations, Evidence, Consent/Legal Basis, Notifications, Audit, Compliance and Financial Records. Employer, candidate and referrer are scoped capabilities of existing actors, not new login principals. Preserve separate aggregates/state machines for Order, Reservation, JobApplication and ReferralRewardClaim. Employer controls hiring; MASTER facilitates and audits.
+
+See EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md for journeys, attribution precedence, role matrix, pilot and acceptance tests. Target design only; not implementation evidence.
