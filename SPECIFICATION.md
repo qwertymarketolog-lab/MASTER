@@ -112,3 +112,30 @@ A user may discover a service provider, accept an order, and separately reserve 
 
 The initial infrastructure experiment is partner-first and manually operated. No production category is preselected. See SPACE_AND_EQUIPMENT_MODEL.md, BOOKING_AND_CAPACITY_MODEL.md and WORKSHOP_OPERATIONS_AND_SAFETY.md. Four unresolved founder choices and the pilot gates are recorded in FOUNDATION_V1_1_ADDENDUM.md.
 
+
+## Foundation v1.2 — employment-first product direction
+
+MASTER's primary user-facing promise is to widen access to legitimate work and earning opportunities. The next product priority is Engine C — Employment and Referrals. Engine A (services/orders) and Engine B (infrastructure/production access) remain separate complementary engines. This is a prioritization change, not a claim that employment opportunities or employer partnerships already exist.
+
+The first screen should help a person express what work they seek, what they can do today, their experience (including no experience), availability and location/remote preferences. A CV is not the only acceptable entry path. The platform may route a person to entry-level vacancies, employer training, supervised practice, skill development, service orders or access to production resources. MASTER offers access to opportunities; it does not guarantee hiring or income.
+
+### Employment journey
+
+1. Discover employer-authorized opportunities by role, location, schedule, experience, compensation and engagement type.
+2. Review verified employer identity, vacancy source, duties, terms and selection stages.
+3. Create a minimal candidate profile or apply with a structured skills profile; attach a CV only where useful/required and disclosed.
+4. Submit an application with purpose-specific notice/consent and see the employer's pipeline status.
+5. Communicate/interview with the employer; employer alone controls selection and hiring.
+6. Where a vacancy has an authorized referral program, share or use a scoped referral link and review its terms and qualifying event.
+7. Track the application and, where applicable, referral attribution/reward decision separately.
+
+### Opportunity type boundary
+
+Every opportunity distinguishes employment, temporary/shift work, training/apprenticeship, internship, contractor service, project gig and volunteering. Contractor work is not labelled employment; training is not represented as guaranteed hiring. Each type has distinct terms, contract and legal review.
+
+### Employer journey
+
+Employer organization and representative are verified; employer-authorized vacancy content and source are reviewed; applicants are received in a Party-scoped employer workspace; hiring stages and outcomes are recorded with audit. MASTER facilitates the workflow and does not become the employer by virtue of listing a vacancy.
+
+Detailed states, API, data entities, referral attribution and legal/operational gates are in EMPLOYMENT_AND_REFERRAL_ENGINE.md.
+
