@@ -102,3 +102,13 @@ No custom bank/payment wallet, no storage of card data, no passport-scan archive
 ## 17. Launch gates
 
 Pilot launch requires approved legal/business model, reviewed privacy notices and contracts, confirmed payment and receipt responsibilities, security review, incident/backup procedures, provider eligibility rules, complaint handling, support ownership, and successful end-to-end tests. Identity/account linking, authorization, and cross-tenant isolation tests are required before exposing multi-Party or Organization workflows. UNKNOWN means HOLD, not approval.
+
+
+## 18. Foundation v1.1 — infrastructure and production access
+
+MASTER has two independent economic engines: (A) services and orders; (B) access to facilities, workstations, equipment and production capacity. They share identity, Party, agreements, evidence, trust, compliance and audit capabilities, but do not share one generic lifecycle.
+
+A user may discover a service provider, accept an order, and separately reserve a partner resource. A reservation is not an Order subtype and does not prove payment. The user journey for infrastructure is: discover facility/resource → review operator, capability, restrictions and rate → request/hold slot → receive confirmation → satisfy access prerequisites → check in/use/check out → inspection/incident handling → close reservation.
+
+The initial infrastructure experiment is partner-first and manually operated. No production category is preselected. See SPACE_AND_EQUIPMENT_MODEL.md, BOOKING_AND_CAPACITY_MODEL.md and WORKSHOP_OPERATIONS_AND_SAFETY.md. Four unresolved founder choices and the pilot gates are recorded in FOUNDATION_V1_1_ADDENDUM.md.
+
