@@ -39,13 +39,17 @@ A CV is not the only route. Support a structured skills profile and assisted com
 
 Do not infer protected/sensitive characteristics or use them for ranking. Avoid passport scans, health data, family status and other sensitive data unless a documented necessity and legal basis exist for a specific process.
 
-## 5. Employer onboarding and vacancy lifecycle
+## 5. Optional employer onboarding and vacancy lifecycle
 
-Verify the employer organization and authorized representative; identify the actual employer/hiring decision-maker; agree vacancy, applicant-data, communication and referral terms; verify vacancy source and material claims; audit employer workspace administrators.
+This section applies only when an employer chooses a direct workspace, authorized feed/API integration or in-platform application workflow. It is **not** a prerequisite for listing a vacancy from an independently approved source. For aggregator listings, source access/display rights, provenance, permitted fields and freshness are reviewed through the Source Registry; the employer may remain unregistered and unverified. Never imply partnership or verified employer status from the source listing alone.
+
+Where a direct employer relationship exists, verify the employer organization and authorized representative; identify the actual employer/hiring decision-maker; agree vacancy, applicant-data, communication and referral terms; verify vacancy source and material claims; audit employer workspace administrators.
 
 Vacancy states: DRAFT → REVIEW_REQUIRED → PUBLISHED → PAUSED / CLOSED / EXPIRED, with REJECTED, WITHDRAWN and SUSPENDED alternatives. Revalidate stale vacancies. Do not publish scraped/copied vacancies without source authorization and terms.
 
-## 6. Application and hiring pipeline
+## 6. Optional in-platform application and hiring pipeline
+
+The default aggregator apply route is an outbound link to the original employer/source application destination. This section applies only to explicitly authorized in-platform submissions. A redirect/click is not an application, and MASTER must not collect candidate CV or application data merely because a user follows an external link.
 
 Application states: SUBMITTED → RECEIVED → SCREENING → INTERVIEW → OFFER → HIRED. Alternatives: REJECTED, WITHDRAWN, ON_HOLD, NO_RESPONSE, NOT_SELECTED, OFFER_DECLINED, EXPIRED.
 
@@ -75,7 +79,7 @@ Employer-funded hypotheses: recruiter subscription, vacancy publication/campaign
 
 ## 10. Candidate protection and trust
 
-Verify employer identity, representative authority and vacancy provenance. Mark unverified, partner-sourced and employer-confirmed claims distinctly. Prohibit candidate payment demands, suspicious advance fees, document harvesting, fake vacancies and deceptive compensation claims. Provide reporting, moderation, suspension and appeal. Do not promise hiring, income, interviews or rewards. Keep ranking explainable and reviewable; prohibit discriminatory criteria and protected-trait inference. Separate public profile from private applications; apply least privilege, retention limits, purpose limitation and audit to CVs, contact data, interview notes and hiring outcomes.
+Verify source provenance and permission for every published listing. Verify employer identity and representative authority only where MASTER claims a verified employer status or enables a direct employer integration. Mark employer-as-published, source publisher, unverified identity, verified employer, partner-sourced and employer-confirmed claims distinctly. Prohibit candidate payment demands, suspicious advance fees, document harvesting, fake vacancies and deceptive compensation claims. Provide reporting, moderation, suspension and appeal. Do not promise hiring, income, interviews or rewards. Keep ranking explainable and reviewable; prohibit discriminatory criteria and protected-trait inference. Separate public profile from private applications; apply least privilege, retention limits, purpose limitation and audit to CVs, contact data, interview notes and hiring outcomes.
 
 ## 11. Data model additions
 
@@ -92,7 +96,7 @@ Reuse Account, Person, Party, Organization, Membership, Representation, Evidence
 
 ## 12. Architecture and API
 
-Add Employment & Opportunity and Referral Management bounded modules to the modular monolith. Reuse identity, organization, evidence, consent, notification, audit and financial records. No MVP microservice.
+Engine C contains the Source Registry/Rights Policy, source adapters and scheduler, ingestion/normalization/deduplication, provenance moderation, search, freshness/expiry and outbound redirect analytics. Employer workspace, direct application and Referral Management are optional bounded integrations enabled only after their respective authorization and legal/data gates. Reuse identity, organization, evidence, consent, notification, audit and financial records. No MVP microservice.
 
 Illustrative endpoints:
 - GET /opportunities; GET /opportunities/{id};
