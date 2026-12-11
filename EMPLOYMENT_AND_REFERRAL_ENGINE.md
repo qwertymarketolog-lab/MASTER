@@ -126,7 +126,7 @@ Employer remains responsible for its hiring decision and employment contract whe
 
 ## 15. Metrics and stop conditions
 
-Funnel: verified active employers → live verified vacancies → views → applications → qualified applications → interviews → offers → hires → retained hires where measurable. Report denominators/cohorts; clicks and CV submissions are not hires.
+Aggregator funnel: approved sources → fetch success → normalized/published vacancies → fresh listings → search impressions → outbound clicks. These are catalogue/discovery metrics; outbound clicks are not applications or hires. For optional authorized employer integrations, separately measure applications → qualified applications → interviews → offers → hires → retained hires where measurable. Report denominators/cohorts and never infer downstream outcomes from clicks.
 
 Track candidate response, withdrawals, employer no-response, misleading vacancy reports, complaints, repeat employer usage and trust. Referral metrics: attribution accuracy, duplicates, qualifying events, disputed claims, confirmed rewards and payout completion.
 
@@ -134,7 +134,7 @@ Pause an employer/vacancy for identity or authority failure, fake or misleading 
 
 ## 16. Decisions and remaining open questions
 
-**Founder decisions recorded 2026-12-11:** audience includes all categories of people (no experience through qualified specialists); first employer pilot spans several segments rather than a single-industry dependency. Target a bounded cohort of 3–5 verified employers across 2–3 segments, initially production/technical, logistics/warehouse and retail/service. Office/digital/SME is optional where a real current vacancy and responsive employer exist. This is a product direction, not a claim of signed partnerships.
+**Founder decisions recorded 2026-12-11:** audience includes all categories of people (no experience through qualified specialists); the catalogue may cover several segments rather than depend on one industry. The earlier target cohort of 3–5 verified employers across 2–3 segments (production/technical, logistics/warehouse, retail/service; office/digital/SME optional) is retained only as a possible validation experiment for direct employer integrations. Under ADR-2026-019 it is not a launch dependency for vacancy aggregation and is not a claim of signed partnerships.
 
 Still OPEN and blocking affected live features: direct employer vs authorized recruitment partner scope; first referral model; qualifying event/retention period; exact attribution rule in signed terms; named pilot employers and vacancies; explicitly authorized integrations. Candidate onboarding supports both no-experience and experienced paths; neither is the exclusive priority.
 
