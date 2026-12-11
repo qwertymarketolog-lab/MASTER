@@ -49,3 +49,17 @@
 - **Impact:** Booking API, data model, security, audit, operations, payment and support.
 - **Evidence:** Conceptual lifecycle and acceptance criteria in BOOKING_AND_CAPACITY_MODEL.md; no implementation or test evidence.
 - **Approval required:** Technical/data/security review and legal/operational review of cancellation, access and payment terms.
+
+
+## ADR-2026-017 — Employment and Referral Engine as Near-Term Product Priority
+
+- **Status:** PROPOSED
+- **Date:** 2026-12-11
+- **Context:** MASTER's mission is to widen access to earning opportunities. A vacancy/referral experience creates a direct channel to employment at enterprises and SMEs and complements services and infrastructure access.
+- **Decision proposal:** Add Engine C — Employment and Referrals — as a distinct bounded domain and make it the near-term product/market priority. Keep Engine A (services/orders) and Engine B (infrastructure/production access) distinct and active as complementary opportunity paths. Reuse the shared identity, Party, Organization, evidence, consent, trust, audit and financial core.
+- **Alternatives:** Remain a two-engine service/infrastructure platform; merge vacancies into generic service orders; build a standalone job board. Rejected as either missing the clarified mission, conflating legal/workflow types, or duplicating identity and trust.
+- **Consequences:** Add employer verification, vacancy lifecycle, candidate profile/application pipeline, referral attribution and reward evidence. Employer acquisition and candidate UX become first priority. Legal and data risks increase; no scraping or referral payout is assumed.
+- **Impact:** SPECIFICATION, ARCHITECTURE, DATA_MODEL, SECURITY, THREAT_MODEL, BUSINESS_AND_LEGAL_MODEL, BUSINESS_VALIDATION_LAYER, ROADMAP, economics and API.
+- **Evidence:** Founder direction on 2026-12-11; target employer segments are hypotheses, not signed partners or validated demand.
+- **Approval required:** Product owner; technical/security/data review; Russian employment/recruitment, personal-data, tax and payment counsel; employer pilot agreement.
+
