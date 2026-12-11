@@ -76,3 +76,16 @@
 - **Impact:** README, SPECIFICATION, ARCHITECTURE, EMPLOYMENT_AND_REFERRAL_ENGINE, ROADMAP, economics, traceability and test matrix.
 - **Evidence:** Founder decision recorded in project conversation on 2026-12-11.
 - **Approval required:** Product owner; technical/security/data review; legal review; employer pilot agreements.
+
+
+## ADR-2026-019 — Aggregator-First Employment Product
+
+- **Status:** PROPOSED
+- **Date:** 2026-12-12
+- **Context:** The previous employment design over-weighted direct employer onboarding and a small partner cohort. Founder clarified that MASTER must collect vacancies from known brands and enterprises into one platform; employers need not join MASTER for a sourced vacancy to be listed.
+- **Decision proposal:** Engine C's primary surface is a multi-source vacancy aggregator. Approved official career pages, authorized ATS/API/feeds and licensed distributors can supply listings subject to source-specific access/display rights. Default application route is outbound to the original official application page. Direct in-platform application, employer workspaces and paid referral programs are optional authorized extensions. Source publisher, named employer, verified employer and MASTER partner are distinct concepts. Organic sharing does not create a paid referral.
+- **Alternatives:** Employer-partnership-first marketplace; unapproved bulk scraping; mandatory in-platform applications. Rejected because they misstate the founder's product intent, create avoidable dependency, or introduce source-rights/privacy risks.
+- **Consequences:** Add source registry, rights evidence, adapters, canonical vacancy schema, provenance, deduplication, freshness/expiry, redirect analytics and takedown controls. Employer partner count is not the MVP gate. Source rights and legal review are per-source launch blockers.
+- **Supersedes:** The employer-onboarding-first MVP sequence in earlier Engine C text and the bounded employer cohort as a launch dependency. It does not remove employer integrations where explicitly authorized.
+- **Evidence:** Founder clarification recorded in project conversation on 2026-12-11.
+- **Approval required:** Product owner; technical/security/data review; source-specific legal review before each source activation.
