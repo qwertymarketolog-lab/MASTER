@@ -45,3 +45,23 @@ A status may change to PASS only with a linked, dated evidence record and accoun
 | F12-11 | Pilot uses authorized vacancies and bounded employer cohort | Pilot approval | NOT VERIFIED |
 | F12-12 | Funnel distinguishes applications, interviews and actual hires | Metric/data validation | NOT VERIFIED |
 
+
+
+## Foundation v1.3 — audience, segment and scenario acceptance
+
+**Status:** NOT EXECUTED. The companion test matrix is an executable specification target, not evidence of passing tests.
+
+| ID | Acceptance criterion | Required evidence | Status |
+|---|---|---|---|
+| F13-01 | Candidate journeys support no-experience users and qualified specialists | Persona-based UX tests | NOT VERIFIED |
+| F13-02 | Pilot spans 2–3 segments with a bounded verified employer cohort | Employer evidence and cohort report | NOT VERIFIED |
+| F13-03 | Employer identity and representative authority precede vacancy publication | EMP-01…EMP-03 | NOT VERIFIED |
+| F13-04 | Vacancy provenance and material terms are complete and versioned | EMP-04…EMP-07 | NOT VERIFIED |
+| F13-05 | Candidate consent, privacy, correction and withdrawal work | CAN-01…CAN-07; SYS-03/SYS-06 | NOT VERIFIED |
+| F13-06 | Referrers cannot access candidate private data | REF-10 | NOT VERIFIED |
+| F13-07 | Attribution conflicts use disclosed deterministic rules | REF-04…REF-06; REF-11 | NOT VERIFIED |
+| F13-08 | Reward requires verified qualifying event and approved payout route | REF-08…REF-12 | BLOCKED |
+| F13-09 | Employment stays separate from Order and Reservation | SYS-07 | NOT VERIFIED |
+| F13-10 | Hiring funnel and economics are reported by segment | OPS-03 and scorecard | NOT VERIFIED |
+| F13-11 | Legal, privacy, security and operating gates pass before launch | Written approvals/runbooks | BLOCKED |
+
