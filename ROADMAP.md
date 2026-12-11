@@ -61,30 +61,28 @@ Track qualified providers, active providers, customer requests, response time, o
 
 ## Foundation v1.2 — employment-first roadmap priority
 
-### Stage 1C — Verified employer and referral pilot (near-term priority)
+### Stage 1C — Aggregator-first vacancy discovery (near-term priority)
 
-1. Select a narrow employer segment and approach 3–5 prospective employers; no partnership is assumed until signed.
-2. Verify employer organizations, representatives and authorized vacancy sources.
-3. Publish a small curated vacancy set with explicit engagement type and terms.
-4. Launch candidate profiles and applications with a CV-optional structured skills path.
-5. Operate a simple employer hiring pipeline with manual status verification.
-6. Add one referral program only after employer authorization, signed terms, candidate notice, qualifying event and legal/tax/payment review.
-7. Measure qualified applications, interviews, hires, response time, complaints, repeat employer usage and referral attribution accuracy.
+1. Establish a source registry and review access, display, attribution, retention, rate-limit and takedown conditions for each source.
+2. Connect a small number of approved official career pages, employer-authorized ATS/API/feeds or licensed distributors.
+3. Ingest, normalize, deduplicate, moderate and index vacancies with provenance, source attribution and freshness.
+4. Launch multi-segment search and outbound apply links to original destinations; no employer registration is required for an independently authorized sourced listing.
+5. Operate stale/broken-link, source outage, takedown and user-report workflows.
+6. Measure catalogue quality, source coverage, search relevance, outbound clicks (not applications), freshness, moderation cost and candidate trust.
+7. Add direct employer workspaces, in-platform applications and paid referrals only as separately authorized and reviewed extensions.
 
-**Exit:** real employer usage, evidence of hiring outcomes, candidate trust, repeat demand, unit economics and written legal/data review. No mass scraping, automated candidate decisions or reward payouts in the first MVP.
+**Exit:** source permissions recorded; provenance and freshness complete; duplicate/broken-link quality measured; apply links work; takedowns and source outages handled; legal, privacy, security and operational gates approved. Employer partner count is not the catalogue MVP gate. No unapproved scraping, access-control bypass, candidate-paid applications, automated final hiring decisions or automated reward payouts.
 
 Engine A and Engine B validation remain separate workstreams and must not be conflated with employment funnel metrics.
 
-## Foundation v1.3 — audience-wide, multi-segment employment pilot
+## Foundation v1.3 — audience-wide, multi-segment direction (historical cohort proposal)
 
 - Audience: all categories, including no-experience candidates and qualified professionals.
-- Employer cohort: target 3–5 verified employers across 2–3 segments; start with production/technical, logistics/warehouse and retail/service hypotheses. Office/digital/SME is optional where a real hiring need and responsive employer exist.
-- Manually verify employers, authorized vacancy sources and vacancy terms; support CV-optional structured applications and employer pipeline.
-- Run referral only for an employer-authorized program after signed terms, attribution rules and legal/tax/payment review.
-- Report funnel and economics by segment; views, clicks and CVs are not hires.
-- No mass scraping, unbounded launch, automated final candidate selection, candidate-paid applications or automated reward payout.
+- The earlier target of 3–5 verified employers across 2–3 segments remains an optional validation experiment for direct employer integrations, not a dependency for the vacancy catalogue.
+- Report catalogue quality and candidate discovery separately from optional in-platform applications, employer hiring outcomes and referral results.
+- No unapproved scraping, unbounded launch, automated final candidate selection, candidate-paid applications or automated reward payout.
 
-**Exit:** 3–5 employers across 2–3 segments actually use the workflow; candidate response/trust is acceptable; interviews/offers/hires are evidenced; segment economics and repeat demand reviewed; legal, privacy, security and operational gates approved. If only one segment yields evidence, narrow the next iteration based on data.
+**Supersession:** ADR-2026-019 and Foundation v1.4 below replace the employer-cohort-first sequence for Engine C. Do not use the former 3–5 employer exit criterion to block aggregator MVP.
 
 
 ## Foundation v1.4 — aggregator-first employment MVP
