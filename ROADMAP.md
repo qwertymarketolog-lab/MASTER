@@ -85,3 +85,16 @@ Engine A and Engine B validation remain separate workstreams and must not be con
 - No mass scraping, unbounded launch, automated final candidate selection, candidate-paid applications or automated reward payout.
 
 **Exit:** 3–5 employers across 2–3 segments actually use the workflow; candidate response/trust is acceptable; interviews/offers/hires are evidenced; segment economics and repeat demand reviewed; legal, privacy, security and operational gates approved. If only one segment yields evidence, narrow the next iteration based on data.
+
+
+## Foundation v1.4 — aggregator-first employment MVP
+
+1. Build source registry and per-source rights/terms review; employer partnership is not a launch dependency.
+2. Connect a small number of approved official career pages, ATS feeds/APIs or licensed distributors.
+3. Ingest, normalize, deduplicate, moderate and index vacancies with source attribution and freshness.
+4. Launch multi-segment search with outbound apply links to original destinations.
+5. Add broken-link, stale-vacancy, source takedown and user-report operations.
+6. Add in-platform application only where explicitly authorized and technically supported.
+7. Enable paid referrals only for a program with written sponsor authority, versioned terms and approved payout/legal route.
+
+**Exit:** source permissions recorded; provenance complete; duplicate/freshness quality measured; apply links work; no false partner claims; source outages/takedowns handled. Employer partner count is not the MVP gate.
