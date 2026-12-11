@@ -45,3 +45,13 @@ For IT/design/engineering projects, define ownership or license scope, transfer 
 
 ## 11. Decision gate
 No public launch or live money movement until qualified counsel and the selected payment provider confirm the actual contractual and fiscal flow. Legal unknowns are launch blockers, not assumptions.
+
+
+## 12. Infrastructure and physical operations — v1.1
+
+Engine B introduces facilities, workstations, equipment and production capacity. For each site/resource, distinguish at least: premises owner/lawful holder, facility operator, equipment owner, access provider, maintenance provider, training/supervision provider, customer-facing supplier and payment recipient. These roles may belong to different Parties.
+
+A listing or partner agreement does not itself prove title, authority to grant access, permitted use, safety compliance or absence of statutory duties. The actual operator and the party controlling the premises/equipment must be identified from facts, contracts and conduct. Do not use a generic disclaimer to transfer mandatory duties.
+
+Before any pilot, obtain a site-specific Russian legal review of rights to premises/equipment, consumer and civil-law terms, tax/receipt/payment roles and applicability of relevant legislation, plus an operational safety review. Consider 289-FZ, 103-FZ, 54-FZ, 152-FZ, 161-FZ, 115-FZ, NPD rules, consumer protection, occupational safety, fire safety and manufacturer restrictions only as applicable to the actual model. This document does not decide applicability.
+
