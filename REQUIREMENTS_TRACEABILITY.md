@@ -85,3 +85,23 @@ This file maps requirements to design locations and future verification evidence
 
 The checklist in F11_ACCEPTANCE_CHECKLIST.md is NOT EXECUTED. A proposed design row is not implementation or verification evidence.
 
+
+## Foundation v1.2 employment and referral requirements
+
+| ID | Requirement | Design reference | Verification evidence | Status |
+|---|---|---|---|---|
+| F12-01 | Engine C is distinct from service Orders and resource Reservations | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Domain/state review | PROPOSED |
+| F12-02 | Employer organization and representative are verified | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Evidence-backed onboarding review | BLOCKED |
+| F12-03 | Vacancy type and material terms are explicit/versioned | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Vacancy contract tests | PROPOSED |
+| F12-04 | Candidate can apply using structured skills without mandatory CV | EMPLOYMENT_AND_REFERRAL_ENGINE.md | UX acceptance test | PROPOSED |
+| F12-05 | Employer controls hiring decision; MASTER does not guarantee placement | SPECIFICATION.md | UX/legal review | PROPOSED |
+| F12-06 | Candidate data is purpose-limited and Party-scoped | SECURITY.md; DATA_MODEL.md | Access-control and privacy tests | NOT IMPLEMENTED |
+| F12-07 | Referral program has signed terms and defined qualifying event | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Employer contract and event evidence | BLOCKED |
+| F12-08 | Referral attribution is auditable and resistant to duplicates/fraud | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Abuse-case and integration tests | NOT IMPLEMENTED |
+| F12-09 | No candidate-paid application fee or candidate-data sale | EMPLOYMENT_AND_REFERRAL_ENGINE.md | Contract, UX and policy review | PROPOSED |
+| F12-10 | Recruitment, labour, privacy, tax and payment applicability reviewed | BUSINESS_AND_LEGAL_MODEL.md | Written Russian legal opinion | BLOCKED |
+| F12-11 | Employer MVP is direct/authorized, limited and manually verified | ROADMAP.md | Pilot scope and source authorization | PROPOSED |
+| F12-12 | Hiring funnel reports actual hires, not clicks/CVs | MASTER_DUAL_ENGINE_ECONOMICS.md | Metric definitions and source reconciliation | PROPOSED |
+
+These requirements are documentation-level proposals. No employer, vacancy, referral payout, implementation or hiring result is VERIFIED by this table.
+
