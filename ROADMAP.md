@@ -75,3 +75,13 @@ Track qualified providers, active providers, customer requests, response time, o
 
 Engine A and Engine B validation remain separate workstreams and must not be conflated with employment funnel metrics.
 
+## Foundation v1.3 — audience-wide, multi-segment employment pilot
+
+- Audience: all categories, including no-experience candidates and qualified professionals.
+- Employer cohort: target 3–5 verified employers across 2–3 segments; start with production/technical, logistics/warehouse and retail/service hypotheses. Office/digital/SME is optional where a real hiring need and responsive employer exist.
+- Manually verify employers, authorized vacancy sources and vacancy terms; support CV-optional structured applications and employer pipeline.
+- Run referral only for an employer-authorized program after signed terms, attribution rules and legal/tax/payment review.
+- Report funnel and economics by segment; views, clicks and CVs are not hires.
+- No mass scraping, unbounded launch, automated final candidate selection, candidate-paid applications or automated reward payout.
+
+**Exit:** 3–5 employers across 2–3 segments actually use the workflow; candidate response/trust is acceptable; interviews/offers/hires are evidenced; segment economics and repeat demand reviewed; legal, privacy, security and operational gates approved. If only one segment yields evidence, narrow the next iteration based on data.
