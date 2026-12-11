@@ -6,7 +6,7 @@
 
 ## 1. Strategic model
 
-MASTER has two distinct economic engines sharing identity, catalog, agreements, trust, compliance, audit and financial-record infrastructure.
+MASTER has three distinct economic engines (A, B and C) sharing identity, catalog, agreements, trust, compliance, audit and financial-record infrastructure.
 
 ### Engine A — Services and orders
 
@@ -119,3 +119,8 @@ Track separately: verified active employers, live verified vacancies, qualified 
 
 No revenue model or referral reward flow is approved until employer contracts, legal/tax classification, candidate-data handling, provider and accounting reviews are complete. Detailed design: EMPLOYMENT_AND_REFERRAL_ENGINE.md.
 
+## 10. Engine C — segment-aware employment economics
+
+Engine C is the near-term priority and is measured independently from A and B. Pilot several employer segments in a bounded cohort; do not blend segment results. Report employer acquisition/service cost, vacancy activation, qualified applications, response time, interview/offer/hire conversion, time-to-fill, repeat usage, candidate complaints and referral outcomes by segment and opportunity type.
+
+Potential employer-funded models remain hypotheses: subscription, vacancy campaign, qualified sourcing or contractually approved success/referral service. Do not charge candidates. A referral reward is a separate employer-funded obligation under signed terms and approved tax/payment treatment; it is not automatically platform revenue. See EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md.
