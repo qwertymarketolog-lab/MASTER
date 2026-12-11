@@ -105,18 +105,18 @@ Illustrative endpoints:
 
 Every endpoint needs Party-scoped authorization, idempotency for consequential commands, data minimization, audit and rate limits. Public vacancy search never exposes private candidate data.
 
-## 13. MVP sequence
+## 13. MVP sequence — aggregator-first
 
-1. Onboard and verify a small number of real employers.
-2. Publish a limited number of employer-authorized vacancies.
-3. Search/filter by location, schedule, experience and opportunity type.
-4. Accept structured candidate profiles/applications without mandatory CV.
-5. Provide a simple employer pipeline and candidate status updates.
-6. Manually verify vacancy status and hiring outcomes.
-7. Pilot one employer-approved referral program only after signed terms and attribution rules.
-8. Measure qualified applications, interviews, hires, time-to-fill, candidate response and repeat employer usage.
+1. Create a source registry and complete source-specific access/display/retention review before activation.
+2. Connect a small number of approved official career pages, employer-authorized ATS/API/feeds or licensed distributors.
+3. Ingest, normalize, deduplicate, moderate and index permitted vacancy fields with provenance and freshness.
+4. Launch multi-segment public search with clear source/employer/verification/partner distinctions and outbound links to original application destinations.
+5. Operate stale/broken-link detection, source takedown, user reporting, moderation and correction workflows.
+6. Measure source coverage, catalogue quality, freshness, duplicate rate, search relevance, outbound clicks and operating cost. Do not count clicks as applications or hires.
+7. Add direct employer workspaces and in-platform applications only as optional, explicitly authorized integrations with approved applicant-data controls.
+8. Add paid referral only for a sponsor-authorized program with versioned terms, qualifying evidence and approved legal/tax/provider/accounting route.
 
-Do not start with mass vacancy scraping, mass outreach, AI candidate ranking, automated reward payouts, payroll, HRIS, background checks or a universal ATS. Integrations require permission, data protection review and stable source contracts. Start with direct employer onboarding and authorized sources.
+Employer registration, partnership or a 3–5 employer cohort is not a prerequisite for catalogue inclusion. Do not use unapproved bulk scraping, access-control/CAPTCHA bypass, mass outreach, AI final candidate selection, automated reward payouts, payroll, HRIS, background checks or a universal ATS in the aggregator MVP. See VACANCY_AGGREGATION_ARCHITECTURE.md and EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md.
 
 ## 14. Legal and compliance gate
 
