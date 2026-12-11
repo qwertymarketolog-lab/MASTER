@@ -40,6 +40,10 @@ Nothing in this repository should be interpreted as legal advice, a guarantee of
 - `REQUIREMENTS_TRACEABILITY.md` — requirement-to-design-to-test traceability.
 - `THREAT_MODEL.md` — assets, threat scenarios, mitigations, and residual risks.
 
+## Frontend demo skeleton (this branch)
+
+Branch `frontend/demo-skeleton-v1` adds a **demonstration frontend skeleton** in `frontend/` (Next.js App Router + TypeScript + Tailwind). It is demo-mode only: data and sessions are fictional, there is no backend, authentication, or real operations. See `frontend/README.md` and the in-app page «О платформе» for scope and deliberate limitations.
+
 ## Working status vocabulary
 
 - **PROPOSED** — suggested, not approved.
