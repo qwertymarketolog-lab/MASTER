@@ -132,6 +132,8 @@ Track candidate response, withdrawals, employer no-response, misleading vacancy 
 
 Pause an employer/vacancy for identity or authority failure, fake or misleading terms, candidate-fee demands, data misuse, discrimination concerns or serious unresolved complaints. Pause reward claims where employer confirmation, terms, tax/payment route or attribution integrity is missing.
 
-## 16. Open decisions
+## 16. Decisions and remaining open questions
 
-First employer segment and 3–5 pilot employers; direct employer vs authorized recruitment partner scope; first referral model; qualifying event/retention period; entry-level vs experienced candidate priority; explicitly authorized integrations. These remain OPEN and block affected live features.
+**Founder decisions recorded 2026-12-11:** audience includes all categories of people (no experience through qualified specialists); first employer pilot spans several segments rather than a single-industry dependency. Target a bounded cohort of 3–5 verified employers across 2–3 segments, initially production/technical, logistics/warehouse and retail/service. Office/digital/SME is optional where a real current vacancy and responsive employer exist. This is a product direction, not a claim of signed partnerships.
+
+Still OPEN and blocking affected live features: direct employer vs authorized recruitment partner scope; first referral model; qualifying event/retention period; exact attribution rule in signed terms; named pilot employers and vacancies; explicitly authorized integrations. Candidate onboarding supports both no-experience and experienced paths; neither is the exclusive priority.
