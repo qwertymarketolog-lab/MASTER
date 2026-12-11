@@ -87,7 +87,7 @@ MASTER now has three engines sharing one identity and trust core. Engine C is th
 
 ## Foundation v1.3 — all-audience, multi-segment pilot
 
-The candidate audience includes people with no profession or experience and qualified specialists. The first employer cohort is planned as 3–5 verified employers across 2–3 segments (production/technical, logistics/warehouse, retail/service; office/digital/SME optional when there is a real responsive employer). This is a controlled hypothesis, not confirmed partnerships. See EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md for the three actor journeys, attribution precedence, access matrix and acceptance tests.
+The candidate audience includes people with no profession or experience and qualified specialists. The earlier 3–5 employer cohort across 2–3 segments is retained only as an optional validation experiment for direct employer integrations; it is not a launch dependency for the aggregator catalogue under ADR-2026-019. See EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md for source, candidate, optional employer and referrer journeys, access rules and acceptance tests.
 
 
 
