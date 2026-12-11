@@ -121,13 +121,13 @@ The first screen should help a person express what work they seek, what they can
 
 ### Employment journey
 
-1. Discover employer-authorized opportunities by role, location, schedule, experience, compensation and engagement type.
-2. Review verified employer identity, vacancy source, duties, terms and selection stages.
-3. Create a minimal candidate profile or apply with a structured skills profile; attach a CV only where useful/required and disclosed.
-4. Submit an application with purpose-specific notice/consent and see the employer's pipeline status.
-5. Communicate/interview with the employer; employer alone controls selection and hiring.
-6. Where a vacancy has an authorized referral program, share or use a scoped referral link and review its terms and qualifying event.
-7. Track the application and, where applicable, referral attribution/reward decision separately.
+1. Discover vacancies from approved sources by role, location, schedule, experience, compensation and engagement type; public catalogue browsing does not require employer onboarding.
+2. Review employer-as-published, source publisher, verification/partner status, duties, terms, freshness and original application destination as separate facts.
+3. Follow the default outbound route to the original employer/source application page. A click is not an application, and MASTER does not infer application or hiring outcomes from a redirect.
+4. Create a minimal candidate profile only for features that need it. For an explicitly authorized in-platform application, show the data recipient and purpose-specific notice/choice before sharing a structured profile; attach a CV only where useful/required and disclosed.
+5. Where the application is handled in an authorized integration, communicate/interview with the employer; employer alone controls selection and hiring.
+6. Where a vacancy has an authorized referral program, share or use a scoped referral link and review its terms and qualifying event. Ordinary sharing creates no reward entitlement.
+7. Track an in-platform application and, where applicable, referral attribution/reward decision separately; do not invent status for outbound applications.
 
 ### Opportunity type boundary
 
@@ -135,7 +135,7 @@ Every opportunity distinguishes employment, temporary/shift work, training/appre
 
 ### Employer journey
 
-Employer organization and representative are verified; employer-authorized vacancy content and source are reviewed; applicants are received in a Party-scoped employer workspace; hiring stages and outcomes are recorded with audit. MASTER facilitates the workflow and does not become the employer by virtue of listing a vacancy.
+Optional employer integration: organization and representative are verified; employer-authorized feed/workspace and applicant-data terms are reviewed; applicants are received in a Party-scoped employer workspace only where direct application is authorized; hiring stages and outcomes are recorded with audit. This workflow is not required for a sourced vacancy to appear in the catalogue. MASTER facilitates the workflow and does not become the employer by virtue of listing a vacancy.
 
 Detailed states, API, data entities, referral attribution and legal/operational gates are in EMPLOYMENT_AND_REFERRAL_ENGINE.md.
 
