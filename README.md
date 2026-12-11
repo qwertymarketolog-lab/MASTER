@@ -40,6 +40,7 @@ MASTER объединяет три самостоятельных, но связ
 - `SPECIFICATION.md` — продуктовые границы, акторы и пользовательские сценарии.
 - `ARCHITECTURE.md` — модули, системные границы и интеграции.
 - `DATA_MODEL.md` — концептуальные сущности и жизненные циклы.
+- `MASTER_CONCEPTUAL_PLATFORM_MAP.md` — карта общего ядра, трёх двигателей и Opportunity как read/search projection.
 - `IDENTITY_AND_ORGANIZATION_MODEL.md` — идентичность, Party, организации и полномочия.
 - `GLOSSARY.md` — общий язык домена.
 - `SECURITY.md`, `THREAT_MODEL.md`, `DATA_PROTECTION.md` — безопасность и данные.
