@@ -139,3 +139,12 @@ Employer organization and representative are verified; employer-authorized vacan
 
 Detailed states, API, data entities, referral attribution and legal/operational gates are in EMPLOYMENT_AND_REFERRAL_ENGINE.md.
 
+## Foundation v1.3 — all-audience, multi-segment employment pilot
+
+MASTER is open to **all categories of people**: people without a profession or experience, entry-level candidates, career changers, skilled workers, specialists and professionals. Onboarding is progressive and CV-optional. The product helps each person find a realistic next earning opportunity without guaranteeing employment or income.
+
+The first employer pilot uses **several segments**, not a single-industry dependency and not an unrestricted job-board launch. Target a bounded cohort of 3–5 verified employers across 2–3 segments, initially testing production/technical, logistics/warehouse and retail/service opportunities. Add office/digital/SME roles only when a real employer has current vacancies and a responsive contact. These are hypotheses, not confirmed partnerships.
+
+Employer journey: identity/authority verification, scoped workspace roles, authorized vacancy source, complete versioned terms, applications, hiring stages and verified outcome. Candidate journey: no-CV structured profile, explicit data-sharing choices, status tracking, correction, withdrawal and reporting. Referrer journey: employer-authorized program, versioned terms, transparent attribution, qualifying event, evidence, appeal and reviewed reward route.
+
+MASTER must not expose candidate data to referrers, charge candidates to apply, sell candidate data, scrape unauthorized vacancies, promise hiring/rewards or automatically decide final hiring. Use manual review for employer/vacancy verification, hire confirmation and referral claims in MVP.
