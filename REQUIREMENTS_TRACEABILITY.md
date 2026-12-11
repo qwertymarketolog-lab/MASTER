@@ -138,3 +138,26 @@ F13 tests are specifications and remain NOT RUN until executed against an implem
 | AGG-08 | Ordinary sharing creates no paid referral entitlement | §8 | Referral boundary tests | NOT VERIFIED |
 | AGG-09 | Paid referral requires sponsor authority and qualifying evidence | §8 | Program authorization tests | BLOCKED |
 | AGG-10 | No unsupported partner/endorsement claims | §§2, 7 | Moderation tests | NOT VERIFIED |
+
+
+## Backend/API specification v0.1
+
+The following rows define proposed implementation evidence. All remain **NOT IMPLEMENTED / NOT RUN** until code and reproducible checks exist.
+
+| ID | Requirement | Design reference | Required evidence | Status |
+|---|---|---|---|---|
+| BE-001 | Public catalogue exposes published vacancies only | BACKEND_API_DATABASE_SPECIFICATION.md §6.1 | API integration test | NOT IMPLEMENTED |
+| BE-002 | Vacancy inclusion does not require employer registration when source policy permits | §§1, 2, 4.3 | Source-origin integration test | NOT VERIFIED |
+| BE-003 | Source activation requires current access/display permission evidence | §§4.2, 5, 7.1 | Negative activation test + review evidence | BLOCKED |
+| BE-004 | Every published vacancy has provenance, attribution and freshness | §§4.3, 5 | API/UI test | NOT IMPLEMENTED |
+| BE-005 | Outbound apply uses a stored validated destination; arbitrary URLs are rejected | §§4.4, 5, 6.1 | Redirect security test | NOT IMPLEMENTED |
+| BE-006 | Outbound click never becomes an application or hiring outcome | §§5, 7.4 | Domain/API test | NOT IMPLEMENTED |
+| BE-007 | Cross-Party access is denied unless scoped authority exists | §§5, 8 | Authorization/IDOR test matrix | NOT IMPLEMENTED |
+| BE-008 | Source ingestion is idempotent and isolated per source | §§4.2, 5, 7.2 | Replay and outage tests | NOT IMPLEMENTED |
+| BE-009 | Employer workspace and in-platform applications require explicit data-access grant | §§2, 4.5, 6.4 | Negative integration/access tests | BLOCKED |
+| BE-010 | Referral reward qualification requires sponsor terms and verified evidence | §§4.6, 5, 7.4 | Domain test + contract evidence | BLOCKED |
+| BE-011 | Candidate data has purpose, access, retention and deletion controls | §§4.5, 9.2 | Data inventory + privacy/security tests | BLOCKED |
+| BE-012 | Engine A Order and Engine B Reservation retain independent lifecycles | §§4.7, 5, 7.5 | Domain/contract tests | NOT IMPLEMENTED |
+| BE-013 | Production readiness includes successful backup restoration | §9.4, BE-024 | Restore drill report | NOT VERIFIED |
+
+These rows are specifications, not evidence of implemented controls. The complete acceptance matrix is in BACKEND_API_DATABASE_SPECIFICATION.md §10.
