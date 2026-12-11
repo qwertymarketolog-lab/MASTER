@@ -1,6 +1,6 @@
 # MASTER
 
-**MASTER** — единая модульная платформа, которая помогает людям и организациям получать доступ к заказам, профессиональным услугам, рабочим пространствам, оборудованию и производственным возможностям. MASTER соединяет спрос, исполнителей и инфраструктуру; владение собственным оборудованием или помещением не должно быть обязательным условием для начала работы.
+**MASTER** — единая модульная платформа доступа к заработку и работе. Главный продуктовый приоритет — проверенные работодатели, вакансии, трудоустройство и авторизованные реферальные программы. Дополнительные двигатели — услуги/заказы и доступ к рабочим пространствам, оборудованию и производственным возможностям. Платформа открыта для всех категорий людей — от кандидатов без опыта до квалифицированных специалистов.
 
 Первый территориальный пилот планируется в Лесном, Свердловская область, Россия.
 
@@ -8,7 +8,7 @@
 
 **Этап:** документационный фундамент и проверка продуктовой/операционной модели.  
 **Реализация:** production-код отсутствует; описанные процессы являются целевой моделью.  
-**Foundation v1.1:** проектное расширение двух экономических двигателей и инфраструктурного контура; новые решения не означают юридического одобрения или готовности к запуску.
+**Foundation v1.3:** проектное расширение до трёх двигателей с приоритетом работы и рефералок; аудитория — все категории людей, первый работодательский пилот — несколько сегментов. Документы не означают юридического одобрения или готовности к запуску.
 
 Ничто в репозитории не является юридическим заключением, гарантией соответствия законодательству или подтверждением доступности платёжного/инфраструктурного провайдера.
 
@@ -83,4 +83,8 @@ The near-term product priority is **Engine C — Employment and Referrals**: hel
 The mission is access to opportunity, not a guarantee of employment or income. Employer segments (factories, enterprises, logistics, retail, services, banks, IT and SMEs) are target segments, not claimed partnerships. See EMPLOYMENT_AND_REFERRAL_ENGINE.md for opportunity types, employer verification, candidate experience, hiring pipeline, referral rules, privacy, legal gates and MVP.
 
 MASTER now has three engines sharing one identity and trust core. Engine C is the near-term product and go-to-market priority; no existing engine or legal boundary is silently removed.
+
+## Foundation v1.3 — all-audience, multi-segment pilot
+
+The candidate audience includes people with no profession or experience and qualified specialists. The first employer cohort is planned as 3–5 verified employers across 2–3 segments (production/technical, logistics/warehouse, retail/service; office/digital/SME optional when there is a real responsive employer). This is a controlled hypothesis, not confirmed partnerships. See EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md for the three actor journeys, attribution precedence, access matrix and acceptance tests.
 
