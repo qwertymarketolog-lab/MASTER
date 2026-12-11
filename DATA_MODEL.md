@@ -100,3 +100,19 @@ The proposed financial object boundaries and lifecycle contracts are defined in 
 
 ## 12. Financial accounting model extension
 The proposed chart-of-accounts seed, posting conditions, reconciliation evidence and lifecycle independence are specified in TRANSACTION_FINANCIAL_MODEL.md §8. No statutory chart, custody model, revenue-recognition rule or production posting configuration is approved. Ledger entries must reference authoritative source events and accounting-policy versions; suspense entries require ownership and ageing, never silent balancing.
+
+
+## Foundation v1.1 — infrastructure entities
+
+The following conceptual entities extend the existing model; they are proposals, not a frozen relational schema:
+- Facility; FacilityPartyRole; SpaceZone;
+- Resource; ResourceCapability; ResourceAssetLink;
+- EquipmentAsset; AvailabilityRule; ResourceRate; ResourceAccessPolicy;
+- Reservation; ReservationEvent; ResourceAccessGrant;
+- SafetyCredential; SafetyBriefing; InspectionRecord;
+- MaintenanceWorkOrder; Incident; ResourceConditionSnapshot.
+
+FacilityPartyRole and ResourcePartyRole connect existing Party records to facilities/resources with a role, validity interval, evidence reference and status. Do not create a new WorkshopMaster or EquipmentOwner user type. Distinguish Resource (bookable capability) from EquipmentAsset (physical inventory item). A workstation may comprise several assets.
+
+Reservation stores a frozen rate/policy snapshot and independent event history. BookingStatus, PaymentStatus, AccessStatus, ResourceCondition and IncidentStatus remain separate. See SPACE_AND_EQUIPMENT_MODEL.md and BOOKING_AND_CAPACITY_MODEL.md. Physical access instructions and precise location data require restricted, booking-scoped access.
+
