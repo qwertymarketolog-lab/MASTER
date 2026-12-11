@@ -105,3 +105,20 @@ The checklist in F11_ACCEPTANCE_CHECKLIST.md is NOT EXECUTED. A proposed design 
 
 These requirements are documentation-level proposals. No employer, vacancy, referral payout, implementation or hiring result is VERIFIED by this table.
 
+## Foundation v1.3 — scenario and test coverage
+
+| ID | Requirement | Design / test reference | Evidence | Status |
+|---|---|---|---|---|
+| F13-01 | All candidate categories supported, including no experience and qualified specialists | EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md; CAN-01…CAN-09 | UX tests across personas | NOT VERIFIED |
+| F13-02 | Pilot spans several employer segments but remains bounded | EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md; OPS-02 | Verified employer cohort | NOT VERIFIED |
+| F13-03 | Employer identity and representative authority precede publication | EMP-01…EMP-03 | Verification/access tests | NOT VERIFIED |
+| F13-04 | Vacancy provenance and material terms are verified/versioned | EMP-04…EMP-07 | Vacancy workflow tests | NOT VERIFIED |
+| F13-05 | Candidate consent, correction, withdrawal and privacy enforced | CAN-01…CAN-07; SYS-03/SYS-06 | Privacy/security tests | NOT VERIFIED |
+| F13-06 | Referrer cannot access candidate private data | REF-10 | Authorization test | NOT VERIFIED |
+| F13-07 | Attribution conflicts resolved under disclosed terms | REF-04…REF-06; REF-11 | Attribution tests | NOT VERIFIED |
+| F13-08 | Reward depends on verified qualifying event and approved payout route | REF-08…REF-12 | Employer evidence/finance reconciliation | BLOCKED |
+| F13-09 | Cross-engine state/data boundaries remain separate | SYS-07 | Domain/API tests | NOT VERIFIED |
+| F13-10 | Hiring funnel/economics reported by segment | OPS-03 and scorecard | Reconciled analytics | NOT VERIFIED |
+| F13-11 | Legal, privacy, security and operational gates pass before launch | Launch blockers in test matrix | Written approvals/runbooks | BLOCKED |
+
+F13 tests are specifications and remain NOT RUN until executed against an implementation. No pass or employer result is implied.
