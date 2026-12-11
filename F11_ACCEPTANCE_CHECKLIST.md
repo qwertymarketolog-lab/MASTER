@@ -24,3 +24,24 @@
 | F11-18 | Requirements map to implementation and reproducible verification | Traceability and CI/test evidence | NOT VERIFIED |
 
 A status may change to PASS only with a linked, dated evidence record and accountable reviewer. Legal approval, operational approval, implementation and software verification are separate evidence dimensions.
+
+
+## Foundation v1.2 — Employment Engine review checklist
+
+**Status:** NOT EXECUTED. These checks do not replace the F11 checks.
+
+| ID | Acceptance criterion | Required evidence | Status |
+|---|---|---|---|
+| F12-01 | Employment is distinct from Order and Reservation | Domain/state review | NOT VERIFIED |
+| F12-02 | Employer and authorized representative verified | Employer evidence | NOT VERIFIED |
+| F12-03 | Vacancy terms and engagement type are explicit/versioned | Vacancy review/tests | NOT VERIFIED |
+| F12-04 | Structured candidate profile supports no-CV path | UX test | NOT VERIFIED |
+| F12-05 | Employer retains hiring decision; no guarantee claims | Legal/UX review | NOT VERIFIED |
+| F12-06 | Candidate data is Party-scoped and purpose-limited | Security/privacy tests | NOT VERIFIED |
+| F12-07 | Referral program has written terms and qualifying event | Signed employer terms | NOT VERIFIED |
+| F12-08 | Referral attribution and reward claim are auditable | Abuse and payout tests | NOT VERIFIED |
+| F12-09 | No candidate application fee or data sale | Contract/UX/policy audit | NOT VERIFIED |
+| F12-10 | Recruitment/labour/privacy/tax/payment review completed | Written Russian legal opinion | NOT VERIFIED |
+| F12-11 | Pilot uses authorized vacancies and bounded employer cohort | Pilot approval | NOT VERIFIED |
+| F12-12 | Funnel distinguishes applications, interviews and actual hires | Metric/data validation | NOT VERIFIED |
+
