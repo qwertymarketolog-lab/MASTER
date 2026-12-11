@@ -58,3 +58,20 @@ Track qualified providers, active providers, customer requests, response time, o
 
 **Exit:** real usage and repeat-demand evidence; resource-level contribution model; named operational owner; partner/site legal and safety review; documented stop conditions. No equipment purchase or facility lease is implied.
 
+
+## Foundation v1.2 — employment-first roadmap priority
+
+### Stage 1C — Verified employer and referral pilot (near-term priority)
+
+1. Select a narrow employer segment and approach 3–5 prospective employers; no partnership is assumed until signed.
+2. Verify employer organizations, representatives and authorized vacancy sources.
+3. Publish a small curated vacancy set with explicit engagement type and terms.
+4. Launch candidate profiles and applications with a CV-optional structured skills path.
+5. Operate a simple employer hiring pipeline with manual status verification.
+6. Add one referral program only after employer authorization, signed terms, candidate notice, qualifying event and legal/tax/payment review.
+7. Measure qualified applications, interviews, hires, response time, complaints, repeat employer usage and referral attribution accuracy.
+
+**Exit:** real employer usage, evidence of hiring outcomes, candidate trust, repeat demand, unit economics and written legal/data review. No mass scraping, automated candidate decisions or reward payouts in the first MVP.
+
+Engine A and Engine B validation remain separate workstreams and must not be conflated with employment funnel metrics.
+
