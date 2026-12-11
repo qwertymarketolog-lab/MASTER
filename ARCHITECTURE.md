@@ -111,3 +111,10 @@ See EMPLOYMENT_SCENARIOS_AND_TEST_MATRIX.md for journeys, attribution precedence
 ## Foundation v1.4 — aggregator-first source architecture
 
 Engine C is centred on Vacancy Aggregation: Source Registry/Rights Policy, source adapters/scheduler, ingestion queue, parser/normalizer, deduplication, provenance moderation, search/ranking, freshness/expiry and outbound redirect analytics. Employer Workspace and direct application are optional integration modules, not dependencies for catalogue inclusion. Sources include official employer career sites, authorized ATS/API/feed and licensed distributors subject to source-specific permission. Public accessibility is not permission to scrape or republish. Separate SourceOrganization, SourcePublisher, EmployerPartner and ReferralProgramSponsor. Default apply route is an outbound link. Direct application requires explicit authorization and reviewed data sharing. Ordinary sharing is not a paid referral. See VACANCY_AGGREGATION_ARCHITECTURE.md.
+
+
+## Foundation v1.4 — backend/API contract
+
+The implementation-facing backend contract is documented in `BACKEND_API_DATABASE_SPECIFICATION.md`. It defines proposed module ownership, Phase 1 aggregator scope, logical tables, REST endpoint inventory, authorization boundaries, lifecycle rules, security/privacy controls and acceptance evidence.
+
+The document is a proposed specification only. PostgreSQL, REST/OpenAPI 3.1 and exact runtime choices remain subject to repository and operational review. No physical schema, API, adapter, legal approval or implementation is claimed. Engine A and Engine B remain separate bounded contexts; their complete implementation specifications are not replaced by the Phase 1 aggregator contract.
