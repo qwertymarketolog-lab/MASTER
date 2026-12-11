@@ -137,3 +137,10 @@ Pause an employer/vacancy for identity or authority failure, fake or misleading 
 **Founder decisions recorded 2026-12-11:** audience includes all categories of people (no experience through qualified specialists); first employer pilot spans several segments rather than a single-industry dependency. Target a bounded cohort of 3–5 verified employers across 2–3 segments, initially production/technical, logistics/warehouse and retail/service. Office/digital/SME is optional where a real current vacancy and responsive employer exist. This is a product direction, not a claim of signed partnerships.
 
 Still OPEN and blocking affected live features: direct employer vs authorized recruitment partner scope; first referral model; qualifying event/retention period; exact attribution rule in signed terms; named pilot employers and vacancies; explicitly authorized integrations. Candidate onboarding supports both no-experience and experienced paths; neither is the exclusive priority.
+
+
+## Foundation v1.4 — aggregator-first correction
+
+The primary Engine C entry point is a multi-source vacancy catalogue. Employer registration is **not** required for a vacancy to appear when the source is approved for intended access and display. MASTER aggregates approved official career pages, authorized ATS/API/feeds and licensed distributors; public accessibility alone does not grant scraping or republication rights. Each listing shows source, employer-as-published, freshness, application destination and partner status separately.
+
+Default apply route is outbound to the original official employer/source ATS page. Click-through is not an application or hire. Direct in-platform applications and employer workspaces are optional integrations requiring explicit authorization, a supported submission route and approved applicant-data model. Sharing is organic, not a paid referral. Paid referral is enabled only for a sponsor-authorized program with versioned terms and qualifying evidence. Employer partnership is not a launch gate. The aggregator-first sequence in VACANCY_AGGREGATION_ARCHITECTURE.md §12 supersedes the earlier employer-onboarding-first MVP sequence.
