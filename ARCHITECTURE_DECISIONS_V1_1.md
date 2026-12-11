@@ -63,3 +63,16 @@
 - **Evidence:** Founder direction on 2026-12-11; target employer segments are hypotheses, not signed partners or validated demand.
 - **Approval required:** Product owner; technical/security/data review; Russian employment/recruitment, personal-data, tax and payment counsel; employer pilot agreement.
 
+
+
+## ADR-2026-018 — All-Audience Candidate Strategy and Multi-Segment Employer Pilot
+
+- **Status:** PROPOSED
+- **Date:** 2026-12-11
+- **Context:** Founder decision is to serve all categories of people and test several employer segments in the first employment pilot. A single-industry launch would create avoidable dependency and prematurely narrow the mission; an unrestricted multi-industry launch would exceed validation and operations capacity.
+- **Decision proposal:** Support candidates from no experience to qualified specialists. Run a bounded pilot of 3–5 verified employers across 2–3 segments, initially production/technical, logistics/warehouse and retail/service; optionally office/digital/SME where a real vacancy and responsive employer exist. Manually verify all employers/vacancies and report outcomes by segment.
+- **Alternatives:** Restrict to entry-level candidates; restrict to qualified specialists; launch one industry only; launch a broad unverified job board. Rejected because they narrow the mission, create concentration risk or exceed trust/operational capacity.
+- **Consequences:** Progressive candidate profile, CV-optional structured application, segment-level analytics, multi-segment employer acquisition and explicit pilot caps. No employer partnership is implied.
+- **Impact:** README, SPECIFICATION, ARCHITECTURE, EMPLOYMENT_AND_REFERRAL_ENGINE, ROADMAP, economics, traceability and test matrix.
+- **Evidence:** Founder decision recorded in project conversation on 2026-12-11.
+- **Approval required:** Product owner; technical/security/data review; legal review; employer pilot agreements.
