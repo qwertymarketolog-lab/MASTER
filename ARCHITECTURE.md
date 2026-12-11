@@ -82,3 +82,13 @@ Separate local development, test/CI, staging, and production. Production data mu
 ## 12. Architecture evolution
 
 Every material architecture choice is recorded in ARCHITECTURE_DECISIONS.md. Before changing a decision, use CHANGE_MANAGEMENT.md and inspect affected modules, data, APIs, security, legal obligations, integrations, tests, migration, and rollback. No new domain may require a rewrite of the shared core by default.
+
+
+## 13. Foundation v1.1 — infrastructure bounded contexts
+
+Add the following bounded modules to the modular monolith: Facility Management, Resource & Equipment Management, Availability & Capacity, Booking & Reservation, Access Management, Safety Operations, Maintenance & Incidents. These modules reuse Identity & Access, Parties & Organizations, Agreements, Evidence, Compliance, Audit and Financial Records.
+
+Booking must not be embedded in Orders or Payments. Resource access is granted by a dedicated, scoped authorization record after server-side policy and eligibility checks. Owner, operator, access provider and equipment owner are scoped Party relationships, not global account types.
+
+Do not introduce microservices, IoT, warehouse ERP or production planning for MVP. Detailed conceptual contracts are in SPACE_AND_EQUIPMENT_MODEL.md, BOOKING_AND_CAPACITY_MODEL.md and WORKSHOP_OPERATIONS_AND_SAFETY.md.
+
